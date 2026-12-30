@@ -29,6 +29,7 @@ outputs/summary_tables/*
 !outputs/charts/
 outputs/charts/*
 !outputs/charts/powerbi_*.png
+!outputs/charts/neurolens_architecture_flowchart.png
 
 # OS / Editor
 .DS_Store
