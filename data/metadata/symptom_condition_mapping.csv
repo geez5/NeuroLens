@@ -1,0 +1,18 @@
+standardized_symptom,ADHD,Anxiety,Depression,Sleep_Disorders,OCD,ADRD_MCI,mapping_confidence,supporting_evidence
+Concentration difficulty,Mapped,Mapped,Mapped,Mapped (secondary),Unmapped / Secondary,Mapped (executive/attention),High,"DSM-5 criteria across ADHD, GAD, MDD, and MCI/ADRD cognitive batteries; RDoC Cognitive Systems (Michelini et al., 2021)."
+Sleep disturbance,Mapped,Mapped,Mapped,Mapped (primary),Unmapped / Secondary,Mapped,High,"Bidirectional transdiagnostic mechanism and network bridge symptom (Hyndych et al., 2025, PMID 41662130; Chen et al., 2025, PMID 40499830)."
+Sleep duration,Mapped (short/irregular),Mapped,Mapped (hypo/hypersomnia),Mapped,Unmapped,Mapped,High,Short and excessively long sleep durations show U-shaped risk with psychiatric morbidity and cognitive decline.
+Restlessness (conceptual gap),Mapped,Mapped,Mapped (psychomotor agitation),Mapped (RLS/arousal),Unmapped,Mapped (agitation),Medium,DSM-5 overlapping symptom; flagged as a measurement gap because neither collected CSV contains a dedicated restlessness item.
+Fatigue / low energy,Unmapped / Secondary,Mapped,Mapped,Mapped,Unmapped,Unmapped / Secondary,High,"Borsboom et al. (2011) & Jones et al. (2021) identify fatigue as a central bridge linking depression, GAD, and sleep disturbance."
+Depressed mood / sadness,Unmapped,Mapped (comorbid distress),Mapped (primary),Unmapped / Secondary,Unmapped,Mapped (GDS/neuropsychiatric),High,"HiTOP Distress subfactor (Kotov et al., 2017); measured in ADNI via GDS alongside cognitive decline."
+Anhedonia / loss of interest,Unmapped,Unmapped / Secondary,Mapped (primary),Unmapped,Unmapped,Mapped (apathy overlap),High,Cardinal DSM-5 MDD criterion; overlaps clinically with late-life apathy.
+Appetite disturbance,Unmapped,Unmapped,Mapped,Unmapped,Unmapped,Mapped (weight/appetite shift),Medium,MDD neurovegetative symptom; bidirectional wording combines restriction and overeating.
+Worthlessness / negative self-view,Unmapped,Unmapped / Secondary,Mapped,Unmapped,Unmapped,Unmapped,High,Core cognitive symptom in depressive disorders (HiTOP Internalizing).
+Anxiety / nervousness,Unmapped / Comorbid,Mapped (primary),Mapped (anxious distress),Mapped (hyperarousal),Mapped (distress overlap),Mapped (NPI anxiety),High,"Shared across GAD, panic, OCD, and MDD anxious-distress specifier."
+Panic attacks,Unmapped,Mapped (primary),Mapped (secondary),Unmapped,Unmapped,Unmapped,Medium,HiTOP Fear subfactor; frequency count (0-4) not commensurable with 0-10 severity items.
+Irritability,Mapped,Mapped,Mapped,Mapped (daytime sequela),Unmapped,Mapped (NPI irritability),High,"Transdiagnostic arousal/affective symptom shared by GAD, MDD, ADHD, and sleep deprivation."
+Mood lability,Mapped (emotional dysregulation),Unmapped / Secondary,Mapped (bipolar/atypical),Unmapped,Unmapped,Unmapped,Medium,Reflects affective volatility across mood and neurodevelopmental conditions.
+Obsessive thoughts,Unmapped,Mapped (overlap),Unmapped / Rumination,Unmapped,Mapped (primary),Unmapped,High,Core OCD cognitive intrusion symptom.
+Compulsive behavior,Unmapped,Unmapped,Unmapped,Unmapped,Mapped (primary),Unmapped,High,Core OCD repetitive behavioral criterion.
+Perceived stress,Unmapped,Mapped,Mapped,Mapped,Unmapped / Secondary,Unmapped,Medium,Cross-dataset 1-10 stress scale links work stress (Mental Health) and general stress (Sleep Health).
+Self-harm / suicidal ideation,Unmapped,Unmapped / Secondary,Mapped (high-risk),Unmapped,Unmapped,Unmapped,High,High-risk clinical safety flag; preserved verbatim without rescaling.

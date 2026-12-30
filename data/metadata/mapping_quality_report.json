@@ -1,0 +1,78 @@
+{
+  "harmonized_rows": 10374,
+  "harmonized_columns": 40,
+  "rows_by_dataset": {
+    "global_mental_health_and_lifestyle": 10000,
+    "sleep_health_and_lifestyle": 374
+  },
+  "dictionary_entries_total": 27,
+  "dictionary_entries_active_sources": 26,
+  "unique_standardized_concepts_active": 22,
+  "cross_dataset_comparable_concepts": 3,
+  "cross_dataset_concept_coverage_pct": 13.64,
+  "equivalence_tier_counts": {
+    "non_equivalent": 15,
+    "unmapped_ambiguous": 6,
+    "partially_equivalent": 4,
+    "equivalent": 2
+  },
+  "mapping_confidence_counts": {
+    "High": 16,
+    "Medium": 6,
+    "Low": 5
+  },
+  "flagged_ambiguous_or_unmapped_entries": 6,
+  "symptom_condition_mapping_rows": 17,
+  "harmonized_column_coverage": {
+    "sleep_hours_harmonized": {
+      "non_null_count": 10374,
+      "coverage_pct": 100.0
+    },
+    "sleep_impairment_norm": {
+      "non_null_count": 10374,
+      "coverage_pct": 100.0
+    },
+    "stress_norm": {
+      "non_null_count": 10374,
+      "coverage_pct": 100.0
+    },
+    "symptom_burden_0_100": {
+      "non_null_count": 10000,
+      "coverage_pct": 96.39
+    },
+    "concentration_difficulty_norm": {
+      "non_null_count": 10000,
+      "coverage_pct": 96.39
+    },
+    "depressed_mood_norm": {
+      "non_null_count": 10000,
+      "coverage_pct": 96.39
+    },
+    "anxiety_norm": {
+      "non_null_count": 10000,
+      "coverage_pct": 96.39
+    },
+    "sleep_disorder_label": {
+      "non_null_count": 374,
+      "coverage_pct": 3.61
+    },
+    "physical_activity_harmonized": {
+      "non_null_count": 0,
+      "coverage_pct": 0.0
+    }
+  },
+  "cross_dataset_summary": {
+    "global_mental_health_and_lifestyle": {
+      "n": 10000,
+      "sleep_hours_mean": 6.815,
+      "sleep_impairment_norm_mean": 0.5001,
+      "stress_norm_mean": 0.4993
+    },
+    "sleep_health_and_lifestyle": {
+      "n": 374,
+      "sleep_hours_mean": 7.132,
+      "sleep_impairment_norm_mean": 0.2985,
+      "stress_norm_mean": 0.4872
+    }
+  }
+}
