@@ -1,0 +1,15 @@
+cohort,hypothesis,test_type,n,statistic,p_value,effect_size_name,effect_size,fdr_q_value,significant_fdr_0_05
+SHL_OCC_374,sleep_hours_harmonized differs across Sleep Disorder groups,Kruskal-Wallis H,374,43.8989,2.93415e-10,epsilon_squared,0.1129,0.0,True
+SHL_OCC_374,sleep_impairment_norm differs across Sleep Disorder groups,Kruskal-Wallis H,374,49.1789,2.09381e-11,epsilon_squared,0.1272,0.0,True
+SHL_OCC_374,stress_norm differs across Sleep Disorder groups,Kruskal-Wallis H,374,10.0422,0.00659741,epsilon_squared,0.0217,0.011545,True
+SHL_OCC_374,systolic_bp differs across Sleep Disorder groups,Kruskal-Wallis H,374,205.5022,2.37554e-45,epsilon_squared,0.5485,0.0,True
+SHL_OCC_374,heart_rate differs across Sleep Disorder groups,Kruskal-Wallis H,374,37.2752,8.04992e-09,epsilon_squared,0.0951,0.0,True
+SHL_OCC_374,sleep_hours_harmonized differs across age_bracket,Kruskal-Wallis H,374,72.2725,1.39169e-15,epsilon_squared,0.1872,0.0,True
+SHL_OCC_374,sleep_hours_harmonized correlates with stress_norm,Spearman rho,374,-0.8106,1.74653e-88,spearman_rho,-0.8106,0.0,True
+GMHL_SYNTH_10K,symptom_burden differs across sleep_category,Kruskal-Wallis H,10000,1.5765,0.664734,epsilon_squared,0.0,0.789452,False
+GMHL_SYNTH_10K,symptom_burden differs across screen_time_category,Kruskal-Wallis H,10000,0.7811,0.676673,epsilon_squared,0.0,0.789452,False
+GMHL_SYNTH_10K,symptom_burden differs across diagnosis_evidence_type,Kruskal-Wallis H,10000,116.1542,5.99009e-26,epsilon_squared,0.011419,0.0,True
+GMHL_SYNTH_10K,ever_sought_treatment differs across age_bracket,Chi-Square,10000,3.5123,0.621534,cramers_v,0.0187,0.789452,False
+GMHL_SYNTH_10K,ever_sought_treatment differs across country,Chi-Square,10000,2.4193,0.788602,cramers_v,0.0156,0.849264,False
+GMHL_SYNTH_10K,ever_sought_treatment differs across income_level,Chi-Square,10000,1.0957,0.57819,cramers_v,0.0105,0.789452,False
+GMHL_SYNTH_10K,ever_sought_treatment differs across company_mental_health_support,Chi-Square,10000,0.0729,0.964201,cramers_v,0.0027,0.964201,False

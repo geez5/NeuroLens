@@ -1,0 +1,83 @@
+{
+  "assumptions": [
+    {
+      "cohort": "GMHL_SYNTH_10K",
+      "variable": "symptom_burden",
+      "n": 10000,
+      "skewness": -0.028,
+      "kurtosis": -0.027,
+      "normality_test": "D'Agostino-Pearson",
+      "normality_stat": 1.5572,
+      "normality_p": 0.4590387786520186,
+      "normal_at_alpha_0_05": true
+    },
+    {
+      "cohort": "GMHL_SYNTH_10K",
+      "variable": "sleep_hours_harmonized",
+      "n": 10000,
+      "skewness": -0.012,
+      "kurtosis": -0.113,
+      "normality_test": "D'Agostino-Pearson",
+      "normality_stat": 6.0955,
+      "normality_p": 0.047466467080972415,
+      "normal_at_alpha_0_05": false
+    },
+    {
+      "cohort": "GMHL_SYNTH_10K",
+      "variable": "stress_norm",
+      "n": 10000,
+      "skewness": -0.007,
+      "kurtosis": -1.231,
+      "normality_test": "D'Agostino-Pearson",
+      "normality_stat": 11825.2821,
+      "normality_p": 0.0,
+      "normal_at_alpha_0_05": false
+    },
+    {
+      "cohort": "SHL_OCC_374",
+      "variable": "sleep_hours_harmonized",
+      "n": 374,
+      "skewness": 0.037,
+      "kurtosis": -1.285,
+      "normality_test": "Shapiro-Wilk",
+      "normality_stat": 0.9358,
+      "normality_p": 1.2678283000991692e-11,
+      "normal_at_alpha_0_05": false
+    },
+    {
+      "cohort": "SHL_OCC_374",
+      "variable": "sleep_impairment_norm",
+      "n": 374,
+      "skewness": 0.207,
+      "kurtosis": -0.754,
+      "normality_test": "Shapiro-Wilk",
+      "normality_stat": 0.8939,
+      "normality_p": 1.882810872185283e-15,
+      "normal_at_alpha_0_05": false
+    },
+    {
+      "cohort": "SHL_OCC_374",
+      "variable": "stress_norm",
+      "n": 374,
+      "skewness": 0.154,
+      "kurtosis": -1.326,
+      "normality_test": "Shapiro-Wilk",
+      "normality_stat": 0.8909,
+      "normality_p": 1.1086919424090206e-15,
+      "normal_at_alpha_0_05": false
+    },
+    {
+      "cohort": "SHL_OCC_374",
+      "variable": "sleep_hours_harmonized ~ condition_label",
+      "n": 374,
+      "skewness": null,
+      "kurtosis": null,
+      "normality_test": "Levene Variance Test",
+      "normality_stat": 60.25,
+      "normality_p": 2.194104175624329e-23,
+      "normal_at_alpha_0_05": false
+    }
+  ],
+  "tests_count": 14,
+  "significant_fdr_count": 8
+}
