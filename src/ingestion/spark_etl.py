@@ -5,12 +5,15 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
+from src.harmonization.features import add_engineered_features_spark
 from src.ingestion.schemas import (
+    MENTAL_HEALTH_FIELDS,
     RAW_DATASET_SPECS,
+    SLEEP_HEALTH_FIELDS,
     get_mental_health_schema,
     get_sleep_health_schema,
 )
-from src.preprocessing.cleaning import clean_mental_health_df, clean_sleep_health_df
+from src.preprocessing.cleaning import clean_mental_health_df, clean_sleep_health_df, to_snake_case
 
 
 def create_spark_session(app_name: str = "NeuroLens-PySpark-ETL", master: str = "local[*]"):
@@ -72,6 +75,11 @@ def run_pyspark_etl(spark, data_root: Path) -> list[dict[str, Any]]:
         "sleep_health_and_lifestyle": (get_sleep_health_schema(), clean_sleep_health_df),
     }
 
+    core_cols_map = {
+        "global_mental_health_and_lifestyle": [to_snake_case(c[0]) for c in MENTAL_HEALTH_FIELDS],
+        "sleep_health_and_lifestyle": [to_snake_case(c[0]) for c in SLEEP_HEALTH_FIELDS],
+    }
+
     for key, spec in RAW_DATASET_SPECS.items():
         csv_path = data_root / spec.relative_csv_path
         if not csv_path.exists():
@@ -81,13 +89,18 @@ def run_pyspark_etl(spark, data_root: Path) -> list[dict[str, Any]]:
         schema, cleaner = schema_map[key]
         raw_df = ingest_raw_csv(spark, csv_path, schema)
         cleaned_df, stats = cleaner(raw_df, cohort_id=spec.cohort_id)
-        export_paths = export_cleaned_dataset(cleaned_df, processed_root, spec.output_subdir)
+        featured_df = add_engineered_features_spark(
+            cleaned_df,
+            dataset_key=key,
+            core_columns=core_cols_map[key],
+        )
+        export_paths = export_cleaned_dataset(featured_df, processed_root, spec.output_subdir)
         stats.update({
             "status": "exported",
             "cohort_id": spec.cohort_id,
             "parquet_dir": str(export_paths["parquet_dir"]),
             "csv_dir": str(export_paths["csv_dir"]),
-            "cleaned_column_count": len(cleaned_df.columns),
+            "cleaned_column_count": len(featured_df.columns),
         })
         results.append(stats)
 

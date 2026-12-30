@@ -1,0 +1,88 @@
+{
+  "datasets": {
+    "global_mental_health_and_lifestyle": {
+      "rows": 10000,
+      "columns": 160,
+      "valid_records": 10000,
+      "invalid_records": 0,
+      "age_bracket_counts": {
+        "35-44": 2978,
+        "25-34": 2971,
+        "18-24": 2037,
+        "45-54": 1537,
+        "55-64": 409,
+        "65+": 68
+      },
+      "sleep_category_counts": {
+        "Optimal (7-9h)": 4093,
+        "Borderline (6-7h)": 2703,
+        "Short (<6h)": 2667,
+        "Long (>9h)": 537
+      },
+      "screen_time_category_counts": {
+        "Moderate (4-8h)": 4697,
+        "High (8h+)": 3804,
+        "Low (<4h)": 1499
+      },
+      "diagnosis_evidence_type_counts": {
+        "self_reported_symptoms_only": 6913,
+        "self_reported_prior_diagnosis": 2480,
+        "no_reported_condition": 607
+      },
+      "data_completeness_min": 1.0,
+      "data_completeness_max": 1.0,
+      "data_completeness_mean": 1.0,
+      "symptom_burden_non_null": 10000,
+      "symptom_burden_mean": 49.9,
+      "symptom_burden_min": 14.17,
+      "symptom_burden_max": 81.67,
+      "assessment_date_non_null": 0,
+      "assessment_date_source": {
+        "not_available_in_source": 10000
+      },
+      "comorbidity_count_non_null": 0,
+      "comorbidity_status": {
+        "not_evaluable_single_label_dataset": 10000
+      }
+    },
+    "sleep_health_and_lifestyle": {
+      "rows": 374,
+      "columns": 58,
+      "valid_records": 374,
+      "invalid_records": 0,
+      "age_bracket_counts": {
+        "35-44": 168,
+        "45-54": 89,
+        "25-34": 82,
+        "55-64": 35
+      },
+      "sleep_category_counts": {
+        "Optimal (7-9h)": 219,
+        "Borderline (6-7h)": 149,
+        "Short (<6h)": 6
+      },
+      "screen_time_category_counts": {
+        "Not Collected": 374
+      },
+      "diagnosis_evidence_type_counts": {
+        "no_reported_condition": 219,
+        "unverified_condition_label": 155
+      },
+      "data_completeness_min": 1.0,
+      "data_completeness_max": 1.0,
+      "data_completeness_mean": 1.0,
+      "symptom_burden_non_null": 0,
+      "symptom_burden_mean": null,
+      "symptom_burden_min": null,
+      "symptom_burden_max": null,
+      "assessment_date_non_null": 0,
+      "assessment_date_source": {
+        "not_available_in_source": 374
+      },
+      "comorbidity_count_non_null": 0,
+      "comorbidity_status": {
+        "not_evaluable_single_label_dataset": 374
+      }
+    }
+  }
+}
