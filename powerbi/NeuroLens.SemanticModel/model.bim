@@ -1,0 +1,674 @@
+{
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "harmonized_symptoms",
+        "columns": [
+          {
+            "name": "record_id",
+            "dataType": "string",
+            "sourceColumn": "record_id"
+          },
+          {
+            "name": "source_dataset",
+            "dataType": "string",
+            "sourceColumn": "source_dataset"
+          },
+          {
+            "name": "cohort_id",
+            "dataType": "string",
+            "sourceColumn": "cohort_id"
+          },
+          {
+            "name": "age",
+            "dataType": "int64",
+            "sourceColumn": "age"
+          },
+          {
+            "name": "age_bracket",
+            "dataType": "string",
+            "sourceColumn": "age_bracket"
+          },
+          {
+            "name": "gender_clean",
+            "dataType": "string",
+            "sourceColumn": "gender_clean"
+          },
+          {
+            "name": "country",
+            "dataType": "string",
+            "sourceColumn": "country"
+          },
+          {
+            "name": "income_level",
+            "dataType": "string",
+            "sourceColumn": "income_level"
+          },
+          {
+            "name": "diagnosis_evidence_type",
+            "dataType": "string",
+            "sourceColumn": "diagnosis_evidence_type"
+          },
+          {
+            "name": "comorbidity_count",
+            "dataType": "int64",
+            "sourceColumn": "comorbidity_count"
+          },
+          {
+            "name": "data_completeness_score",
+            "dataType": "double",
+            "sourceColumn": "data_completeness_score"
+          },
+          {
+            "name": "sleep_hours_harmonized",
+            "dataType": "double",
+            "sourceColumn": "sleep_hours_harmonized"
+          },
+          {
+            "name": "sleep_impairment_norm",
+            "dataType": "double",
+            "sourceColumn": "sleep_impairment_norm"
+          },
+          {
+            "name": "stress_norm",
+            "dataType": "double",
+            "sourceColumn": "stress_norm"
+          },
+          {
+            "name": "symptom_burden_0_100",
+            "dataType": "double",
+            "sourceColumn": "symptom_burden_0_100"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "harmonized_symptoms",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\Users\\SHARM\\NeuroLens\\data\\processed\\harmonized\\csv\\harmonized_symptoms.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(PromotedHeaders, {{\"record_id\", type text}, {\"source_dataset\", type text}, {\"cohort_id\", type text}, {\"age\", Int64.Type}, {\"age_bracket\", type text}, {\"gender_clean\", type text}, {\"country\", type text}, {\"income_level\", type text}, {\"diagnosis_evidence_type\", type text}, {\"comorbidity_count\", Int64.Type}, {\"data_completeness_score\", type number}, {\"sleep_hours_harmonized\", type number}, {\"sleep_impairment_norm\", type number}, {\"stress_norm\", type number}, {\"symptom_burden_0_100\", type number}})",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "gmhl_cleaned",
+        "columns": [
+          {
+            "name": "record_id",
+            "dataType": "string",
+            "sourceColumn": "record_id"
+          },
+          {
+            "name": "age_bracket",
+            "dataType": "string",
+            "sourceColumn": "age_bracket"
+          },
+          {
+            "name": "country",
+            "dataType": "string",
+            "sourceColumn": "country"
+          },
+          {
+            "name": "income_level",
+            "dataType": "string",
+            "sourceColumn": "income_level"
+          },
+          {
+            "name": "previously_diagnosed",
+            "dataType": "int64",
+            "sourceColumn": "previously_diagnosed"
+          },
+          {
+            "name": "ever_sought_treatment",
+            "dataType": "int64",
+            "sourceColumn": "ever_sought_treatment"
+          },
+          {
+            "name": "on_therapy_now",
+            "dataType": "int64",
+            "sourceColumn": "on_therapy_now"
+          },
+          {
+            "name": "on_medication",
+            "dataType": "int64",
+            "sourceColumn": "on_medication"
+          },
+          {
+            "name": "has_mental_health_issue",
+            "dataType": "int64",
+            "sourceColumn": "has_mental_health_issue"
+          },
+          {
+            "name": "symptom_burden",
+            "dataType": "double",
+            "sourceColumn": "symptom_burden"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "gmhl_cleaned",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\Users\\SHARM\\NeuroLens\\data\\processed\\global_mental_health_and_lifestyle\\csv\\global_mental_health_and_lifestyle.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(PromotedHeaders, {{\"record_id\", type text}, {\"age_bracket\", type text}, {\"country\", type text}, {\"income_level\", type text}, {\"previously_diagnosed\", Int64.Type}, {\"ever_sought_treatment\", Int64.Type}, {\"on_therapy_now\", Int64.Type}, {\"on_medication\", Int64.Type}, {\"has_mental_health_issue\", Int64.Type}, {\"symptom_burden\", type number}})",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "symptom_dictionary",
+        "columns": [
+          {
+            "name": "concept_id",
+            "dataType": "string",
+            "sourceColumn": "concept_id"
+          },
+          {
+            "name": "standardized_symptom",
+            "dataType": "string",
+            "sourceColumn": "standardized_symptom"
+          },
+          {
+            "name": "hitop_rdoc_domain",
+            "dataType": "string",
+            "sourceColumn": "hitop_rdoc_domain"
+          },
+          {
+            "name": "source_dataset",
+            "dataType": "string",
+            "sourceColumn": "source_dataset"
+          },
+          {
+            "name": "source_column",
+            "dataType": "string",
+            "sourceColumn": "source_column"
+          },
+          {
+            "name": "equivalence_tier",
+            "dataType": "string",
+            "sourceColumn": "equivalence_tier"
+          },
+          {
+            "name": "mapping_confidence",
+            "dataType": "string",
+            "sourceColumn": "mapping_confidence"
+          },
+          {
+            "name": "is_ambiguous_or_unmapped",
+            "dataType": "int64",
+            "sourceColumn": "is_ambiguous_or_unmapped"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "symptom_dictionary",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\Users\\SHARM\\NeuroLens\\data\\metadata\\symptom_dictionary.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(PromotedHeaders, {{\"concept_id\", type text}, {\"standardized_symptom\", type text}, {\"hitop_rdoc_domain\", type text}, {\"source_dataset\", type text}, {\"source_column\", type text}, {\"equivalence_tier\", type text}, {\"mapping_confidence\", type text}, {\"is_ambiguous_or_unmapped\", Int64.Type}})",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "symptom_condition_mapping",
+        "columns": [
+          {
+            "name": "standardized_symptom",
+            "dataType": "string",
+            "sourceColumn": "standardized_symptom"
+          },
+          {
+            "name": "ADHD",
+            "dataType": "string",
+            "sourceColumn": "ADHD"
+          },
+          {
+            "name": "Anxiety",
+            "dataType": "string",
+            "sourceColumn": "Anxiety"
+          },
+          {
+            "name": "Depression",
+            "dataType": "string",
+            "sourceColumn": "Depression"
+          },
+          {
+            "name": "Sleep_Disorders",
+            "dataType": "string",
+            "sourceColumn": "Sleep_Disorders"
+          },
+          {
+            "name": "OCD",
+            "dataType": "string",
+            "sourceColumn": "OCD"
+          },
+          {
+            "name": "ADRD_MCI",
+            "dataType": "string",
+            "sourceColumn": "ADRD_MCI"
+          },
+          {
+            "name": "mapping_confidence",
+            "dataType": "string",
+            "sourceColumn": "mapping_confidence"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "symptom_condition_mapping",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\Users\\SHARM\\NeuroLens\\data\\metadata\\symptom_condition_mapping.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(PromotedHeaders, {{\"standardized_symptom\", type text}, {\"ADHD\", type text}, {\"Anxiety\", type text}, {\"Depression\", type text}, {\"Sleep_Disorders\", type text}, {\"OCD\", type text}, {\"ADRD_MCI\", type text}, {\"mapping_confidence\", type text}})",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "sql_01_symptom_overlap",
+        "columns": [
+          {
+            "name": "cohort_id",
+            "dataType": "string",
+            "sourceColumn": "cohort_id"
+          },
+          {
+            "name": "condition_label",
+            "dataType": "string",
+            "sourceColumn": "condition_label"
+          },
+          {
+            "name": "standardized_symptom",
+            "dataType": "string",
+            "sourceColumn": "standardized_symptom"
+          },
+          {
+            "name": "mean_normalized_severity",
+            "dataType": "double",
+            "sourceColumn": "mean_normalized_severity"
+          },
+          {
+            "name": "elevated_pct",
+            "dataType": "double",
+            "sourceColumn": "elevated_pct"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "sql_01_symptom_overlap",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\Users\\SHARM\\NeuroLens\\outputs\\summary_tables\\sql_01_cross_condition_symptom_overlap.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(PromotedHeaders, {{\"cohort_id\", type text}, {\"condition_label\", type text}, {\"standardized_symptom\", type text}, {\"mean_normalized_severity\", type number}, {\"elevated_pct\", type number}})",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "sql_02_comorbidity_patterns",
+        "columns": [
+          {
+            "name": "cohort_id",
+            "dataType": "string",
+            "sourceColumn": "cohort_id"
+          },
+          {
+            "name": "condition_label",
+            "dataType": "string",
+            "sourceColumn": "condition_label"
+          },
+          {
+            "name": "symptom_co_elevation_tier",
+            "dataType": "string",
+            "sourceColumn": "symptom_co_elevation_tier"
+          },
+          {
+            "name": "record_count",
+            "dataType": "int64",
+            "sourceColumn": "record_count"
+          },
+          {
+            "name": "pct_within_condition",
+            "dataType": "double",
+            "sourceColumn": "pct_within_condition"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "sql_02_comorbidity_patterns",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\Users\\SHARM\\NeuroLens\\outputs\\summary_tables\\sql_02_comorbidity_patterns.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(PromotedHeaders, {{\"cohort_id\", type text}, {\"condition_label\", type text}, {\"symptom_co_elevation_tier\", type text}, {\"record_count\", Int64.Type}, {\"pct_within_condition\", type number}})",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "sql_03_age_comparisons",
+        "columns": [
+          {
+            "name": "cohort_id",
+            "dataType": "string",
+            "sourceColumn": "cohort_id"
+          },
+          {
+            "name": "age_bracket",
+            "dataType": "string",
+            "sourceColumn": "age_bracket"
+          },
+          {
+            "name": "n_records",
+            "dataType": "int64",
+            "sourceColumn": "n_records"
+          },
+          {
+            "name": "mean_sleep_hours",
+            "dataType": "double",
+            "sourceColumn": "mean_sleep_hours"
+          },
+          {
+            "name": "mean_stress_norm",
+            "dataType": "double",
+            "sourceColumn": "mean_stress_norm"
+          },
+          {
+            "name": "mean_symptom_burden_0_100",
+            "dataType": "double",
+            "sourceColumn": "mean_symptom_burden_0_100"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "sql_03_age_comparisons",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\Users\\SHARM\\NeuroLens\\outputs\\summary_tables\\sql_03_age_group_comparisons.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(PromotedHeaders, {{\"cohort_id\", type text}, {\"age_bracket\", type text}, {\"n_records\", Int64.Type}, {\"mean_sleep_hours\", type number}, {\"mean_stress_norm\", type number}, {\"mean_symptom_burden_0_100\", type number}})",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "sql_06_missing_data",
+        "columns": [
+          {
+            "name": "cohort_id",
+            "dataType": "string",
+            "sourceColumn": "cohort_id"
+          },
+          {
+            "name": "field_name",
+            "dataType": "string",
+            "sourceColumn": "field_name"
+          },
+          {
+            "name": "missing_count",
+            "dataType": "int64",
+            "sourceColumn": "missing_count"
+          },
+          {
+            "name": "missing_pct",
+            "dataType": "double",
+            "sourceColumn": "missing_pct"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "sql_06_missing_data",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\Users\\SHARM\\NeuroLens\\outputs\\summary_tables\\sql_06_missing_data_patterns.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(PromotedHeaders, {{\"cohort_id\", type text}, {\"field_name\", type text}, {\"missing_count\", Int64.Type}, {\"missing_pct\", type number}})",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "care_gap_by_condition",
+        "columns": [
+          {
+            "name": "cohort_id",
+            "dataType": "string",
+            "sourceColumn": "cohort_id"
+          },
+          {
+            "name": "group_name",
+            "dataType": "string",
+            "sourceColumn": "group_name"
+          },
+          {
+            "name": "n",
+            "dataType": "int64",
+            "sourceColumn": "n"
+          },
+          {
+            "name": "sought_treatment_pct",
+            "dataType": "double",
+            "sourceColumn": "sought_treatment_pct"
+          },
+          {
+            "name": "active_care_pct",
+            "dataType": "double",
+            "sourceColumn": "active_care_pct"
+          },
+          {
+            "name": "treatment_gap_pct",
+            "dataType": "double",
+            "sourceColumn": "treatment_gap_pct"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "care_gap_by_condition",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\Users\\SHARM\\NeuroLens\\outputs\\summary_tables\\care_gap_by_condition.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(PromotedHeaders, {{\"cohort_id\", type text}, {\"group_name\", type text}, {\"n\", Int64.Type}, {\"sought_treatment_pct\", type number}, {\"active_care_pct\", type number}, {\"treatment_gap_pct\", type number}})",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "fairness_representation",
+        "columns": [
+          {
+            "name": "cohort_id",
+            "dataType": "string",
+            "sourceColumn": "cohort_id"
+          },
+          {
+            "name": "dimension",
+            "dataType": "string",
+            "sourceColumn": "dimension"
+          },
+          {
+            "name": "subgroup",
+            "dataType": "string",
+            "sourceColumn": "subgroup"
+          },
+          {
+            "name": "n",
+            "dataType": "int64",
+            "sourceColumn": "n"
+          },
+          {
+            "name": "cohort_share_pct",
+            "dataType": "double",
+            "sourceColumn": "cohort_share_pct"
+          },
+          {
+            "name": "is_underrepresented_lt5pct",
+            "dataType": "int64",
+            "sourceColumn": "is_underrepresented_lt5pct"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fairness_representation",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\Users\\SHARM\\NeuroLens\\outputs\\summary_tables\\fairness_demographic_representation.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(PromotedHeaders, {{\"cohort_id\", type text}, {\"dimension\", type text}, {\"subgroup\", type text}, {\"n\", Int64.Type}, {\"cohort_share_pct\", type number}, {\"is_underrepresented_lt5pct\", Int64.Type}})",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "_Measures",
+        "columns": [
+          {
+            "name": "Dummy",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "Dummy"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "_Measures",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let Source = #table({\"Dummy\"}, {{1}}) in Source"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Participants",
+            "expression": "DISTINCTCOUNT(harmonized_symptoms[record_id])",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Symptom Harmonization Coverage",
+            "expression": [
+              "VAR ComparableConcepts = CALCULATE(DISTINCTCOUNT(symptom_dictionary[concept_id]), symptom_dictionary[equivalence_tier] IN {\"equivalent\", \"partially_equivalent\"})",
+              "VAR ActiveConcepts = CALCULATE(DISTINCTCOUNT(symptom_dictionary[concept_id]), symptom_dictionary[source_dataset] <> \"none_in_collected_sources\")",
+              "RETURN DIVIDE(ComparableConcepts, ActiveConcepts, 0)"
+            ],
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Data Completeness Rate",
+            "expression": "AVERAGE(harmonized_symptoms[data_completeness_score])",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Therapy Access Rate",
+            "expression": [
+              "VAR InTherapyCount = CALCULATE(COUNTROWS(gmhl_cleaned), gmhl_cleaned[on_therapy_now] = 1)",
+              "VAR EvaluableCount = CALCULATE(COUNTROWS(gmhl_cleaned), NOT(ISBLANK(gmhl_cleaned[on_therapy_now])))",
+              "RETURN DIVIDE(InTherapyCount, EvaluableCount, 0)"
+            ],
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Comorbidity Rate",
+            "expression": [
+              "VAR EvaluableComorbidityRecords = CALCULATE(COUNTROWS(harmonized_symptoms), NOT(ISBLANK(harmonized_symptoms[comorbidity_count])))",
+              "RETURN IF(EvaluableComorbidityRecords = 0, BLANK(), DIVIDE(CALCULATE(COUNTROWS(harmonized_symptoms), harmonized_symptoms[comorbidity_count] >= 2), EvaluableComorbidityRecords))"
+            ],
+            "formatString": "0.00%"
+          },
+          {
+            "name": "High Symptom Burden Rate",
+            "expression": [
+              "VAR HighBurdenCount = CALCULATE(COUNTROWS(harmonized_symptoms), harmonized_symptoms[symptom_burden_0_100] >= 66)",
+              "VAR EvaluableBurdenCount = CALCULATE(COUNTROWS(harmonized_symptoms), NOT(ISBLANK(harmonized_symptoms[symptom_burden_0_100])))",
+              "RETURN DIVIDE(HighBurdenCount, EvaluableBurdenCount, 0)"
+            ],
+            "formatString": "0.00%"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "gmhl_to_harmonized",
+        "fromTable": "gmhl_cleaned",
+        "fromColumn": "record_id",
+        "toTable": "harmonized_symptoms",
+        "toColumn": "record_id",
+        "crossFilteringBehavior": "bothDirections"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+// NeuroLens Power BI DAX Measures (Step 17)
+// Validated against neurolens.db (SQLite) and harmonized_symptoms.parquet (Python)
+
+Total Participants =
+DISTINCTCOUNT ( harmonized_symptoms[record_id] )
+
+Symptom Harmonization Coverage =
+VAR ComparableConcepts =
+    CALCULATE (
+        DISTINCTCOUNT ( symptom_dictionary[concept_id] ),
+        symptom_dictionary[equivalence_tier] IN { "equivalent", "partially_equivalent" }
+    )
+VAR ActiveConcepts =
+    CALCULATE (
+        DISTINCTCOUNT ( symptom_dictionary[concept_id] ),
+        symptom_dictionary[source_dataset] <> "none_in_collected_sources"
+    )
+RETURN
+DIVIDE ( ComparableConcepts, ActiveConcepts, 0 )
+
+Row Harmonized Sleep Stress Coverage =
+DIVIDE (
+    COUNTROWS (
+        FILTER (
+            harmonized_symptoms,
+            NOT ( ISBLANK ( harmonized_symptoms[sleep_hours_harmonized] ) )
+                && NOT ( ISBLANK ( harmonized_symptoms[stress_norm] ) )
+        )
+    ),
+    [Total Participants],
+    0
+)
+
+Data Completeness Rate =
+AVERAGE ( harmonized_symptoms[data_completeness_score] )
+
+Therapy Access Rate =
+VAR InTherapyCount =
+    CALCULATE (
+        COUNTROWS ( gmhl_cleaned ),
+        gmhl_cleaned[on_therapy_now] = 1
+    )
+VAR EvaluableCount =
+    CALCULATE (
+        COUNTROWS ( gmhl_cleaned ),
+        NOT ( ISBLANK ( gmhl_cleaned[on_therapy_now] ) )
+    )
+RETURN
+DIVIDE ( InTherapyCount, EvaluableCount, 0 )
+
+Ever Sought Treatment Rate =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( gmhl_cleaned ), gmhl_cleaned[ever_sought_treatment] = 1 ),
+    CALCULATE ( COUNTROWS ( gmhl_cleaned ), NOT ( ISBLANK ( gmhl_cleaned[ever_sought_treatment] ) ) ),
+    0
+)
+
+Any Active Care Rate =
+DIVIDE (
+    CALCULATE (
+        COUNTROWS ( gmhl_cleaned ),
+        gmhl_cleaned[on_therapy_now] = 1 || gmhl_cleaned[on_medication] = 1
+    ),
+    COUNTROWS ( gmhl_cleaned ),
+    0
+)
+
+Comorbidity Rate =
+VAR EvaluableComorbidityRecords =
+    CALCULATE (
+        COUNTROWS ( harmonized_symptoms ),
+        NOT ( ISBLANK ( harmonized_symptoms[comorbidity_count] ) )
+    )
+RETURN
+IF (
+    EvaluableComorbidityRecords = 0,
+    BLANK (),
+    DIVIDE (
+        CALCULATE (
+            COUNTROWS ( harmonized_symptoms ),
+            harmonized_symptoms[comorbidity_count] >= 2
+        ),
+        EvaluableComorbidityRecords
+    )
+)
+
+High Symptom Burden Rate =
+VAR HighBurdenCount =
+    CALCULATE (
+        COUNTROWS ( harmonized_symptoms ),
+        harmonized_symptoms[symptom_burden_0_100] >= 66
+    )
+VAR EvaluableBurdenCount =
+    CALCULATE (
+        COUNTROWS ( harmonized_symptoms ),
+        NOT ( ISBLANK ( harmonized_symptoms[symptom_burden_0_100] ) )
+    )
+RETURN
+DIVIDE ( HighBurdenCount, EvaluableBurdenCount, 0 )

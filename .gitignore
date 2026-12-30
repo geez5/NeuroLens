@@ -20,12 +20,15 @@ data/metadata/*
 !data/metadata/*.csv
 !data/metadata/*.json
 
-# Generated outputs (summary tables tracked; large binary charts/reports in Drive)
+# Generated outputs (summary tables & dashboard screenshots tracked; other binary charts in Drive)
 outputs/*
 !outputs/.gitkeep
 !outputs/summary_tables/
 outputs/summary_tables/*
 !outputs/summary_tables/*.csv
+!outputs/charts/
+outputs/charts/*
+!outputs/charts/powerbi_*.png
 
 # OS / Editor
 .DS_Store

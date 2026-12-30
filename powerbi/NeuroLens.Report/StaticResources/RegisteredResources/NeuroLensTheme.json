@@ -1,0 +1,14 @@
+{
+  "name": "NeuroLens Clinical Teal",
+  "dataColors": [
+    "#136F63",
+    "#2A9D8F",
+    "#264653",
+    "#E76F51",
+    "#E9C46A",
+    "#457B9D"
+  ],
+  "background": "#F4F7F7",
+  "foreground": "#1F2933",
+  "tableAccent": "#136F63"
+}

@@ -1,0 +1,37 @@
+{
+  "config": "{\"version\": \"5.59\", \"themeCollection\": {\"baseTheme\": {\"name\": \"CY24SU10\", \"version\": \"5.59\", \"type\": 2}, \"customTheme\": {\"name\": \"NeuroLensTheme\", \"version\": \"5.59\", \"type\": 1}}, \"activeSectionIndex\": 0}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "name": "RegisteredResources",
+        "type": 1,
+        "items": [
+          {
+            "name": "NeuroLensTheme",
+            "path": "NeuroLensTheme.json",
+            "type": 202
+          }
+        ]
+      }
+    }
+  ],
+  "sections": [
+    {
+      "name": "Page1CrossDisorder",
+      "displayName": "Cross-Disorder Evidence Landscape",
+      "ordinal": 0,
+      "width": 1280,
+      "height": 720,
+      "visualContainers": []
+    },
+    {
+      "name": "Page2PopulationCareGaps",
+      "displayName": "Population Health & Care Gaps",
+      "ordinal": 1,
+      "width": 1280,
+      "height": 720,
+      "visualContainers": []
+    }
+  ]
+}
