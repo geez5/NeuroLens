@@ -1,0 +1,12 @@
+{
+  "gmhl_n": 10000,
+  "shl_n": 374,
+  "age_treatment_chi2": 3.512,
+  "age_treatment_p": 0.6215,
+  "underrepresented_subgroups_count": 19,
+  "unsupported_comparisons_count": 5,
+  "charts": [
+    "C:\\Users\\SHARM\\NeuroLens\\outputs\\charts\\care_gap_by_condition_and_age.png",
+    "C:\\Users\\SHARM\\NeuroLens\\outputs\\charts\\care_gap_barriers_and_representation.png"
+  ]
+}

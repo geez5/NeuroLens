@@ -1,0 +1,52 @@
+cohort_id,dimension,subgroup,n,cohort_total_n,cohort_share_pct,is_underrepresented_lt5pct
+GMHL_SYNTH_10K,age_bracket,35-44,2978,10000,29.78,0
+GMHL_SYNTH_10K,age_bracket,25-34,2971,10000,29.71,0
+GMHL_SYNTH_10K,age_bracket,18-24,2037,10000,20.37,0
+GMHL_SYNTH_10K,age_bracket,45-54,1537,10000,15.37,0
+GMHL_SYNTH_10K,age_bracket,55-64,409,10000,4.09,1
+GMHL_SYNTH_10K,age_bracket,65+,68,10000,0.68,1
+GMHL_SYNTH_10K,gender,Female,4892,10000,48.92,0
+GMHL_SYNTH_10K,gender,Male,4676,10000,46.76,0
+GMHL_SYNTH_10K,gender,Non-binary,316,10000,3.16,1
+GMHL_SYNTH_10K,gender,Prefer not to say,116,10000,1.16,1
+GMHL_SYNTH_10K,country,USA,2519,10000,25.19,0
+GMHL_SYNTH_10K,country,India,2033,10000,20.33,0
+GMHL_SYNTH_10K,country,Other,1945,10000,19.45,0
+GMHL_SYNTH_10K,country,UK,1458,10000,14.58,0
+GMHL_SYNTH_10K,country,Brazil,1077,10000,10.77,0
+GMHL_SYNTH_10K,country,Germany,968,10000,9.68,0
+GMHL_SYNTH_10K,income_level,Middle,5059,10000,50.59,0
+GMHL_SYNTH_10K,income_level,Low,2951,10000,29.51,0
+GMHL_SYNTH_10K,income_level,High,1990,10000,19.9,0
+GMHL_SYNTH_10K,education,Bachelor,3493,10000,34.93,0
+GMHL_SYNTH_10K,education,Some College,2517,10000,25.17,0
+GMHL_SYNTH_10K,education,High School,1991,10000,19.91,0
+GMHL_SYNTH_10K,education,Master,1514,10000,15.14,0
+GMHL_SYNTH_10K,education,PhD,485,10000,4.85,1
+GMHL_SYNTH_10K,employment_status,Full-time,4473,10000,44.73,0
+GMHL_SYNTH_10K,employment_status,Student,2021,10000,20.21,0
+GMHL_SYNTH_10K,employment_status,Part-time,1537,10000,15.37,0
+GMHL_SYNTH_10K,employment_status,Unemployed,1232,10000,12.32,0
+GMHL_SYNTH_10K,employment_status,Self-employed,737,10000,7.37,0
+SHL_OCC_374,age_bracket,35-44,168,374,44.92,0
+SHL_OCC_374,age_bracket,45-54,89,374,23.8,0
+SHL_OCC_374,age_bracket,25-34,82,374,21.93,0
+SHL_OCC_374,age_bracket,55-64,35,374,9.36,1
+SHL_OCC_374,gender,Male,189,374,50.53,0
+SHL_OCC_374,gender,Female,185,374,49.47,0
+SHL_OCC_374,occupation,Nurse,73,374,19.52,0
+SHL_OCC_374,occupation,Doctor,71,374,18.98,0
+SHL_OCC_374,occupation,Engineer,63,374,16.84,0
+SHL_OCC_374,occupation,Lawyer,47,374,12.57,1
+SHL_OCC_374,occupation,Teacher,40,374,10.7,1
+SHL_OCC_374,occupation,Accountant,37,374,9.89,1
+SHL_OCC_374,occupation,Salesperson,32,374,8.56,1
+SHL_OCC_374,occupation,Software Engineer,4,374,1.07,1
+SHL_OCC_374,occupation,Scientist,4,374,1.07,1
+SHL_OCC_374,occupation,Sales Representative,2,374,0.53,1
+SHL_OCC_374,occupation,Manager,1,374,0.27,1
+BOTH_COHORTS,age_bracket,<18 (Adolescents/Children),0,10374,0.0,1
+SHL_OCC_374,age_bracket,18-24 & 65+,0,374,0.0,1
+BOTH_COHORTS,race_ethnicity,Not Collected Anywhere,0,10374,0.0,1
+SHL_OCC_374,gender,Non-binary / Gender Diverse,0,374,0.0,1
+ADNI_PENDING_DUA,clinical_cognitive,Older Adults with MCI / ADRD,0,0,0.0,1

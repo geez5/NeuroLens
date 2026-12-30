@@ -1,0 +1,6 @@
+comparison,reason
+Treatment access across Mental Health vs. Sleep Health cohorts,"Sleep Health & Lifestyle (SHL_OCC_374) has 100% missingness (structural non-collection) on treatment, medication, therapy, and support fields."
+Causal socioeconomic or policy effects on treatment utilization,GMHL_SYNTH_10K is a synthetic survey dataset; associations reflect data-generator structure rather than real-world clinical causal pathways.
+"Racial, ethnic, language, or rural/urban healthcare disparities","Race/ethnicity, primary language (LEP), insurance status, and urban/rural residence are uncollected across all active datasets."
+"Deep intersectional strata (e.g., 65+ or Prefer-not-to-say gender x Country x Income)",Small subgroup denominators (65+ n=68; Prefer not to say n=116; Non-binary n=316) yield sparse cell counts (<5) and wide confidence intervals.
+Cognitive impairment / dementia care-pathway gaps,ADNI longitudinal records (n=0) are pending DUA download; neither Kaggle dataset includes clinical cognitive assessments or visit dates.

@@ -1,0 +1,9 @@
+cohort_id,group_name,n,sought_treatment_n,sought_treatment_pct,sought_ci95_low,sought_ci95_high,active_care_pct,on_therapy_pct,on_medication_pct,treatment_gap_pct
+GMHL_SYNTH_10K,No Reported Condition,607,230.0,37.89,34.12,41.82,30.15,17.96,15.16,62.11
+GMHL_SYNTH_10K,Self-Reported Mental Health Issue (No Prior Dx),6913,2522.0,36.48,35.36,37.62,34.63,19.18,18.96,63.52
+GMHL_SYNTH_10K,Self-Reported Prior Diagnosis,2480,870.0,35.08,33.23,36.98,32.94,19.15,17.74,64.92
+GMHL_SYNTH_10K,High-Risk Subset: Self-Harm Thoughts,781,259.0,33.16,29.95,36.54,33.67,19.85,18.69,66.84
+GMHL_SYNTH_10K,High-Risk Subset: Suicidal Thoughts,952,332.0,34.87,31.91,37.96,33.4,17.75,19.75,65.13
+SHL_OCC_374,Insomnia (Treatment Not Collected),77,,,,,,,,
+SHL_OCC_374,No Reported Condition (Treatment Not Collected),219,,,,,,,,
+SHL_OCC_374,Sleep Apnea (Treatment Not Collected),78,,,,,,,,
