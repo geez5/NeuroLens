@@ -1,0 +1,49 @@
+{
+  "status": "PENDING_PERMITTED_ADNI_DATA",
+  "adni_raw_dir": "C:\\Users\\SHARM\\NeuroLens\\data\\raw\\adni",
+  "adni_files_found": 0,
+  "sqlite_cognitive_assessments_rows": 0,
+  "expected_adni_tables": [
+    "ADNIMERGE.csv",
+    "MMSE.csv",
+    "CDR.csv",
+    "ADAS.csv",
+    "DXSUM.csv"
+  ],
+  "expected_key_columns": {
+    "participant_id": [
+      "PTID",
+      "RID"
+    ],
+    "date_and_visit": [
+      "EXAMDATE",
+      "VISCODE"
+    ],
+    "cognitive_variables": [
+      "MMSE",
+      "CDRSB",
+      "ADAS11",
+      "ADAS13",
+      "ADASQ4",
+      "MOCA",
+      "RAVLT_immediate",
+      "RAVLT_learning",
+      "RAVLT_forgetting",
+      "TRABSCOR",
+      "FAQ",
+      "EcogPtTotal",
+      "EcogSPTotal",
+      "LDELTOTAL"
+    ],
+    "diagnostic_group": [
+      "DX",
+      "DX_bl"
+    ]
+  },
+  "limitations_and_guardrails": [
+    "ADNI requires an approved LONI IDA account and signed Data Use Agreement (https://ida.loni.usc.edu/).",
+    "No synthetic ADNI data was fabricated; all longitudinal trajectory metrics remain uncomputed until permitted CSVs are supplied.",
+    "Cross-sectional Kaggle datasets (Mental Health & Sleep Health) lack visit dates and clinical cognitive batteries and cannot substitute for ADNI.",
+    "No progression prediction is claimed; once ADNI tables are added, trajectory summaries remain descriptive unless an independently validated longitudinal model is built."
+  ]
+}
