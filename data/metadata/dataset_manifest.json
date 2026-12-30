@@ -1,0 +1,121 @@
+{
+  "project": "NeuroLens",
+  "datasets": [
+    {
+      "name": "Global Mental Health & Lifestyle",
+      "source_url": "https://www.kaggle.com/datasets/dhrubangtalukdar/global-mental-health-and-lifestyle-survey-dataset",
+      "purpose": "Lifestyle and mental health patterns",
+      "status": "collected",
+      "local_dir": "data/raw/global_mental_health_and_lifestyle",
+      "drive_dir": "NeuroLens/datasets/raw/global_mental_health_and_lifestyle",
+      "files": [
+        {
+          "file": "mental_health.csv",
+          "size_bytes": 1774498,
+          "rows": 10000,
+          "columns_count": 51,
+          "columns": [
+            "Age",
+            "Gender",
+            "Country",
+            "Education",
+            "Marital_Status",
+            "Income_Level",
+            "Employment_Status",
+            "Work_Hours_Per_Week",
+            "Remote_Work",
+            "Job_Satisfaction",
+            "Work_Stress_Level",
+            "Work_Life_Balance",
+            "Ever_Bullied_At_Work",
+            "Company_Mental_Health_Support",
+            "Exercise_Per_Week",
+            "Sleep_Hours_Night",
+            "Caffeine_Drinks_Day",
+            "Alcohol_Frequency",
+            "Smoking",
+            "Screen_Time_Hours_Day",
+            "Social_Media_Hours_Day",
+            "Hobby_Time_Hours_Week",
+            "Diet_Quality",
+            "Financial_Stress",
+            "Feeling_Sad_Down",
+            "Loss_Of_Interest",
+            "Sleep_Trouble",
+            "Fatigue",
+            "Poor_Appetite_Or_Overeating",
+            "Feeling_Worthless",
+            "Concentration_Difficulty",
+            "Anxious_Nervous",
+            "Panic_Attacks",
+            "Mood_Swings",
+            "Irritability",
+            "Obsessive_Thoughts",
+            "Compulsive_Behavior",
+            "Self_Harm_Thoughts",
+            "Suicidal_Thoughts",
+            "Family_History_Mental_Illness",
+            "Previously_Diagnosed",
+            "Ever_Sought_Treatment",
+            "On_Therapy_Now",
+            "On_Medication",
+            "Trauma_History",
+            "Social_Support",
+            "Close_Friends_Count",
+            "Feel_Understood",
+            "Loneliness",
+            "Discuss_Mental_Health",
+            "Has_Mental_Health_Issue"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mental Health Risk Assessment",
+      "source_url": "https://www.kaggle.com/datasets/algozee/mental-health-disorder-risk-assessment-dataset",
+      "purpose": "Reported symptoms and mental health indicators",
+      "status": "unavailable",
+      "notes": "Kaggle web URL returned HTTP 404 and API returned HTTP 403 (Permission 'datasets.get' was denied). Dataset appears removed, renamed, or private.",
+      "files": []
+    },
+    {
+      "name": "Sleep Health & Lifestyle",
+      "source_url": "https://www.kaggle.com/datasets/uom190346a/sleep-health-and-lifestyle-dataset",
+      "purpose": "Sleep and lifestyle analysis",
+      "status": "collected",
+      "local_dir": "data/raw/sleep_health_and_lifestyle",
+      "drive_dir": "NeuroLens/datasets/raw/sleep_health_and_lifestyle",
+      "files": [
+        {
+          "file": "Sleep_health_and_lifestyle_dataset.csv",
+          "size_bytes": 24137,
+          "rows": 374,
+          "columns_count": 13,
+          "columns": [
+            "Person ID",
+            "Gender",
+            "Age",
+            "Occupation",
+            "Sleep Duration",
+            "Quality of Sleep",
+            "Physical Activity Level",
+            "Stress Level",
+            "BMI Category",
+            "Blood Pressure",
+            "Heart Rate",
+            "Daily Steps",
+            "Sleep Disorder"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ADNI",
+      "source_url": "https://adni.loni.usc.edu/",
+      "purpose": "Longitudinal Alzheimer's/MCI cognitive assessments",
+      "status": "manual_access_required",
+      "notes": "Requires an approved LONI IDA account and signed ADNI Data Use Agreement (DUA) at https://ida.loni.usc.edu/. Place downloaded tables under datasets/raw/adni/.",
+      "files": []
+    }
+  ]
+}

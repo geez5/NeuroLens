@@ -1,0 +1,65 @@
+dataset,column_name,dtype,rows,pandas_null_count,literal_none_count,empty_str_count,nunique_non_null,domain_category,measurement_type,range_or_samples,harmonization_notes
+global_mental_health_and_lifestyle,Age,int64,10000,0,0,0,57,Demographic,Demographic,18 to 75 (mean=34.95),Integer years (18-75); harmonizable directly with Sleep dataset Age
+global_mental_health_and_lifestyle,Gender,str,10000,0,0,0,4,Demographic,Demographic,"Male, Female, Non-binary, Prefer not to say","4 categories (Female, Male, Non-binary, Prefer not to say)"
+global_mental_health_and_lifestyle,Country,str,10000,0,0,0,6,Demographic,Demographic,"USA, India, Other, Germany, UK","6 buckets (USA, India, Other, UK, Brazil, Germany)"
+global_mental_health_and_lifestyle,Education,str,10000,0,0,0,5,Demographic,Socioeconomic,"Some College, Bachelor, High School, Master, PhD",Ordinal 5 levels (High School to PhD)
+global_mental_health_and_lifestyle,Marital_Status,str,10000,0,0,0,4,Demographic,Demographic,"Single, Married, Divorced, Widowed",4 categories
+global_mental_health_and_lifestyle,Income_Level,str,10000,0,0,0,3,Socioeconomic,Socioeconomic,"Middle, Low, High","3-tier ordinal (Low, Middle, High)"
+global_mental_health_and_lifestyle,Employment_Status,str,10000,0,0,0,5,Socioeconomic,Socioeconomic,"Full-time, Unemployed, Student, Part-time, Self-employed",5 categories
+global_mental_health_and_lifestyle,Work_Hours_Per_Week,int64,10000,0,0,0,68,Work & Stress,Lifestyle / Exposure,0 to 74 (mean=39.66),Numeric 0-74 hrs/week
+global_mental_health_and_lifestyle,Remote_Work,str,10000,0,0,0,3,Work & Stress,Lifestyle / Exposure,"No, Hybrid, Yes",No / Hybrid / Yes
+global_mental_health_and_lifestyle,Job_Satisfaction,int64,10000,0,0,0,10,Work & Stress,Self-Reported Rating,1 to 10 (mean=5.50),1-10 ordinal scale
+global_mental_health_and_lifestyle,Work_Stress_Level,int64,10000,0,0,0,10,Work & Stress,Self-Reported Rating,1 to 10 (mean=5.49),1-10 ordinal; harmonizable to 0-1 normalized stress
+global_mental_health_and_lifestyle,Work_Life_Balance,int64,10000,0,0,0,10,Work & Stress,Self-Reported Rating,1 to 10 (mean=5.49),1-10 ordinal scale
+global_mental_health_and_lifestyle,Ever_Bullied_At_Work,int64,10000,0,0,0,2,Work & Stress,Self-Reported Exposure,0 to 1 (mean=0.25),Binary 0/1 flag
+global_mental_health_and_lifestyle,Company_Mental_Health_Support,str,10000,0,0,0,3,Healthcare Access,Structural Access Indicator,"No, Not sure, Yes",No / Not sure / Yes
+global_mental_health_and_lifestyle,Exercise_Per_Week,str,10000,0,0,0,4,Lifestyle & Digital,Lifestyle / Exposure,"1-2 times, 3-4 times, Never, 5+ times","Ordinal frequency bucket (Never, 1-2, 3-4, 5+ times)"
+global_mental_health_and_lifestyle,Sleep_Hours_Night,float64,10000,0,0,0,81,Sleep,Lifestyle / Exposure,3 to 11 (mean=6.82),Continuous hours (3.0-11.0); harmonizable with Sleep Duration
+global_mental_health_and_lifestyle,Caffeine_Drinks_Day,int64,10000,0,0,0,9,Lifestyle & Digital,Lifestyle / Exposure,0 to 8 (mean=2.02),Integer count 0-8
+global_mental_health_and_lifestyle,Alcohol_Frequency,str,10000,0,0,0,4,Lifestyle & Digital,Lifestyle / Exposure,"Never, Weekly, Rarely, Daily",4-level frequency (Never to Daily)
+global_mental_health_and_lifestyle,Smoking,str,10000,0,0,0,3,Lifestyle & Digital,Lifestyle / Exposure,"Former, Current, Never",Never / Former / Current
+global_mental_health_and_lifestyle,Screen_Time_Hours_Day,float64,10000,0,0,0,151,Lifestyle & Digital,Digital Exposure,1 to 16 (mean=7.06),Continuous hours/day (1.0-16.0)
+global_mental_health_and_lifestyle,Social_Media_Hours_Day,float64,10000,0,0,0,114,Lifestyle & Digital,Digital Exposure,0 to 12 (mean=3.14),Continuous hours/day (0.0-12.0)
+global_mental_health_and_lifestyle,Hobby_Time_Hours_Week,int64,10000,0,0,0,20,Lifestyle & Digital,Lifestyle / Exposure,0 to 19 (mean=4.78),Integer hours/week (0-19)
+global_mental_health_and_lifestyle,Diet_Quality,str,10000,0,0,0,4,Lifestyle & Digital,Lifestyle / Exposure,"Average, Good, Excellent, Poor",4-tier ordinal (Poor to Excellent)
+global_mental_health_and_lifestyle,Financial_Stress,int64,10000,0,0,0,10,Socioeconomic,Self-Reported Rating,1 to 10 (mean=5.48),1-10 ordinal scale
+global_mental_health_and_lifestyle,Feeling_Sad_Down,int64,10000,0,0,0,11,Symptoms (Affective),Self-Reported Symptom,0 to 10 (mean=4.99),0-10 ad-hoc severity rating
+global_mental_health_and_lifestyle,Loss_Of_Interest,int64,10000,0,0,0,11,Symptoms (Affective),Self-Reported Symptom,0 to 10 (mean=5.02),0-10 ad-hoc severity rating
+global_mental_health_and_lifestyle,Sleep_Trouble,int64,10000,0,0,0,11,Sleep,Self-Reported Symptom,0 to 10 (mean=5.00),0-10 severity; inverse-related to Quality of Sleep
+global_mental_health_and_lifestyle,Fatigue,int64,10000,0,0,0,11,Symptoms (Somatic),Self-Reported Symptom,0 to 10 (mean=5.00),0-10 ad-hoc severity rating
+global_mental_health_and_lifestyle,Poor_Appetite_Or_Overeating,int64,10000,0,0,0,11,Symptoms (Somatic),Self-Reported Symptom,0 to 10 (mean=4.97),0-10 ad-hoc severity rating
+global_mental_health_and_lifestyle,Feeling_Worthless,int64,10000,0,0,0,11,Symptoms (Cognitive/Affective),Self-Reported Symptom,0 to 10 (mean=4.98),0-10 ad-hoc severity rating
+global_mental_health_and_lifestyle,Concentration_Difficulty,int64,10000,0,0,0,11,Symptoms (Cognitive),Self-Reported Symptom,0 to 10 (mean=4.95),0-10 ad-hoc severity rating
+global_mental_health_and_lifestyle,Anxious_Nervous,int64,10000,0,0,0,11,Symptoms (Anxiety),Self-Reported Symptom,0 to 10 (mean=4.99),0-10 ad-hoc severity rating
+global_mental_health_and_lifestyle,Panic_Attacks,int64,10000,0,0,0,5,Symptoms (Anxiety),Self-Reported Symptom,0 to 4 (mean=0.55),0-4 frequency count
+global_mental_health_and_lifestyle,Mood_Swings,int64,10000,0,0,0,11,Symptoms (Affective),Self-Reported Symptom,0 to 10 (mean=5.04),0-10 ad-hoc severity rating
+global_mental_health_and_lifestyle,Irritability,int64,10000,0,0,0,11,Symptoms (Affective),Self-Reported Symptom,0 to 10 (mean=5.03),0-10 ad-hoc severity rating
+global_mental_health_and_lifestyle,Obsessive_Thoughts,int64,10000,0,0,0,11,Symptoms (OC-Spectrum),Self-Reported Symptom,0 to 10 (mean=4.94),0-10 ad-hoc severity rating
+global_mental_health_and_lifestyle,Compulsive_Behavior,int64,10000,0,0,0,11,Symptoms (OC-Spectrum),Self-Reported Symptom,0 to 10 (mean=4.96),0-10 ad-hoc severity rating
+global_mental_health_and_lifestyle,Self_Harm_Thoughts,int64,10000,0,0,0,2,Symptoms (High-Risk),Self-Reported Symptom,0 to 1 (mean=0.08),Binary 0/1 flag (7.8% positive)
+global_mental_health_and_lifestyle,Suicidal_Thoughts,int64,10000,0,0,0,2,Symptoms (High-Risk),Self-Reported Symptom,0 to 1 (mean=0.10),Binary 0/1 flag (9.5% positive)
+global_mental_health_and_lifestyle,Family_History_Mental_Illness,int64,10000,0,0,0,2,Clinical History,Self-Reported History,0 to 1 (mean=0.30),Binary 0/1 flag (30.4% positive)
+global_mental_health_and_lifestyle,Previously_Diagnosed,int64,10000,0,0,0,2,Clinical History,Self-Reported Prior Diagnosis,0 to 1 (mean=0.25),Binary 0/1 flag (24.8% positive); self-reported diagnosis history
+global_mental_health_and_lifestyle,Ever_Sought_Treatment,int64,10000,0,0,0,2,Healthcare Access,Care Utilization Flag,0 to 1 (mean=0.36),Binary 0/1 flag (36.2% positive)
+global_mental_health_and_lifestyle,On_Therapy_Now,int64,10000,0,0,0,2,Healthcare Access,Care Utilization Flag,0 to 1 (mean=0.19),Binary 0/1 flag (19.1% positive)
+global_mental_health_and_lifestyle,On_Medication,int64,10000,0,0,0,2,Healthcare Access,Care Utilization Flag,0 to 1 (mean=0.18),Binary 0/1 flag (18.4% positive)
+global_mental_health_and_lifestyle,Trauma_History,int64,10000,0,0,0,2,Clinical History,Self-Reported History,0 to 1 (mean=0.25),Binary 0/1 flag (25.1% positive)
+global_mental_health_and_lifestyle,Social_Support,int64,10000,0,0,0,10,Social Context,Self-Reported Rating,1 to 10 (mean=5.46),1-10 ordinal scale
+global_mental_health_and_lifestyle,Close_Friends_Count,int64,10000,0,0,0,14,Social Context,Self-Reported Count,0 to 13 (mean=4.02),Integer count 0-13
+global_mental_health_and_lifestyle,Feel_Understood,int64,10000,0,0,0,10,Social Context,Self-Reported Rating,1 to 10 (mean=5.47),1-10 ordinal scale
+global_mental_health_and_lifestyle,Loneliness,int64,10000,0,0,0,10,Social Context,Self-Reported Rating,1 to 10 (mean=5.45),1-10 ordinal scale
+global_mental_health_and_lifestyle,Discuss_Mental_Health,str,10000,0,0,0,4,Healthcare Access,Stigma / Help-Seeking,"Sometimes, Never, Yes easily, Rarely",4-level frequency (Never to Yes easily)
+global_mental_health_and_lifestyle,Has_Mental_Health_Issue,int64,10000,0,0,0,2,Outcome / Screening,Composite Symptom/Issue Flag,0 to 1 (mean=0.92),Binary 0/1 flag (92.2% positive vs 24.8% Previously_Diagnosed)
+sleep_health_and_lifestyle,Person ID,int64,374,0,0,0,374,Identifier,Identifier,1 to 374 (mean=187.50),Unique integer 1-374; no duplicates
+sleep_health_and_lifestyle,Gender,str,374,0,0,0,2,Demographic,Demographic,"Male, Female",Binary Male / Female
+sleep_health_and_lifestyle,Age,int64,374,0,0,0,31,Demographic,Demographic,27 to 59 (mean=42.18),Integer years (27-59); harmonizable with Mental Health Age
+sleep_health_and_lifestyle,Occupation,str,374,0,0,0,11,Socioeconomic,Socioeconomic,"Software Engineer, Doctor, Sales Representative, Teacher, Nurse",11 professions; merge 'Salesperson' & 'Sales Representative' carefully
+sleep_health_and_lifestyle,Sleep Duration,float64,374,0,0,0,27,Sleep,Lifestyle / Exposure,5.8 to 8.5 (mean=7.13),Continuous hours (5.8-8.5); harmonizable with Sleep_Hours_Night
+sleep_health_and_lifestyle,Quality of Sleep,int64,374,0,0,0,6,Sleep,Self-Reported Rating,4 to 9 (mean=7.31),Ordinal 4-9; harmonizable on 0-1 scale with inverted Sleep_Trouble
+sleep_health_and_lifestyle,Physical Activity Level,int64,374,0,0,0,16,Lifestyle & Digital,Lifestyle / Exposure,30 to 90 (mean=59.17),Numeric 30-90 (likely mins/day); harmonize with Exercise_Per_Week
+sleep_health_and_lifestyle,Stress Level,int64,374,0,0,0,6,Work & Stress,Self-Reported Rating,3 to 8 (mean=5.39),Ordinal 3-8; harmonize on 0-1 scale with Work_Stress_Level
+sleep_health_and_lifestyle,BMI Category,str,374,0,0,0,4,Physiological,Clinical / Anthropometric,"Overweight, Normal, Obese, Normal Weight",Consolidate 'Normal Weight' (21) into 'Normal' (195)
+sleep_health_and_lifestyle,Blood Pressure,str,374,0,0,0,25,Physiological,Physiological Measurement,"126/83, 125/80, 140/90, 120/80, 132/87",Split 'systolic/diastolic' string into 2 integer columns
+sleep_health_and_lifestyle,Heart Rate,int64,374,0,0,0,19,Physiological,Physiological Measurement,65 to 86 (mean=70.17),Integer bpm (65-86)
+sleep_health_and_lifestyle,Daily Steps,int64,374,0,0,0,20,Lifestyle & Digital,Lifestyle / Activity,3000 to 10000 (mean=6816.84),Integer steps/day (3000-10000)
+sleep_health_and_lifestyle,Sleep Disorder,str,374,219,219,0,2,Clinical / Outcome,Condition Label (Unverified Provenance),"Sleep Apnea, Insomnia","219 literal 'None' strings (not NaN!), 78 Sleep Apnea, 77 Insomnia"

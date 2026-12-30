@@ -17,6 +17,8 @@ data/processed/*
 !data/processed/.gitkeep
 data/metadata/*
 !data/metadata/.gitkeep
+!data/metadata/*.csv
+!data/metadata/*.json
 
 # Generated outputs (stored in Google Drive)
 outputs/*
