@@ -1,0 +1,18 @@
+cohort_id,condition_label,comorbidity_evaluable,comorbidity_status,symptom_co_elevation_tier,record_count,mean_elevated_domains,condition_total_records,pct_within_condition,tier_rank
+GMHL_SYNTH_10K,No Reported Condition,0,not_evaluable_single_label_dataset,2-3 Elevated Domains,321,2.61,607,52.88,1
+GMHL_SYNTH_10K,No Reported Condition,0,not_evaluable_single_label_dataset,4+ Elevated Domains,234,4.36,607,38.55,2
+GMHL_SYNTH_10K,No Reported Condition,0,not_evaluable_single_label_dataset,1 Elevated Domain,44,1.0,607,7.25,3
+GMHL_SYNTH_10K,No Reported Condition,0,not_evaluable_single_label_dataset,0 Elevated Domains,8,0.0,607,1.32,4
+GMHL_SYNTH_10K,Self-Reported Mental Health Issue (No Prior Dx),0,not_evaluable_single_label_dataset,4+ Elevated Domains,3634,4.46,6913,52.57,1
+GMHL_SYNTH_10K,Self-Reported Mental Health Issue (No Prior Dx),0,not_evaluable_single_label_dataset,2-3 Elevated Domains,3036,2.68,6913,43.92,2
+GMHL_SYNTH_10K,Self-Reported Mental Health Issue (No Prior Dx),0,not_evaluable_single_label_dataset,1 Elevated Domain,227,1.0,6913,3.28,3
+GMHL_SYNTH_10K,Self-Reported Mental Health Issue (No Prior Dx),0,not_evaluable_single_label_dataset,0 Elevated Domains,16,0.0,6913,0.23,4
+GMHL_SYNTH_10K,Self-Reported Prior Diagnosis,0,not_evaluable_single_label_dataset,4+ Elevated Domains,1249,4.42,2480,50.36,1
+GMHL_SYNTH_10K,Self-Reported Prior Diagnosis,0,not_evaluable_single_label_dataset,2-3 Elevated Domains,1150,2.67,2480,46.37,2
+GMHL_SYNTH_10K,Self-Reported Prior Diagnosis,0,not_evaluable_single_label_dataset,1 Elevated Domain,75,1.0,2480,3.02,3
+GMHL_SYNTH_10K,Self-Reported Prior Diagnosis,0,not_evaluable_single_label_dataset,0 Elevated Domains,6,0.0,2480,0.24,4
+SHL_OCC_374,Insomnia,0,not_evaluable_single_label_dataset,0 Elevated Domains,72,0.0,77,93.51,1
+SHL_OCC_374,Insomnia,0,not_evaluable_single_label_dataset,1 Elevated Domain,5,1.0,77,6.49,2
+SHL_OCC_374,No Reported Condition,0,not_evaluable_single_label_dataset,0 Elevated Domains,219,0.0,219,100.0,1
+SHL_OCC_374,Sleep Apnea,0,not_evaluable_single_label_dataset,0 Elevated Domains,71,0.0,78,91.03,1
+SHL_OCC_374,Sleep Apnea,0,not_evaluable_single_label_dataset,1 Elevated Domain,7,1.0,78,8.97,2

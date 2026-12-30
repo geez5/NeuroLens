@@ -1,0 +1,55 @@
+cohort_id,country,income_level,workplace_support,total_respondents,issue_flagged_count,untreated_among_flagged,treatment_gap_pct,active_care_pct,untreated_high_risk_count,access_gap_tier,country_mean_gap_pct,gap_severity_rank
+GMHL_SYNTH_10K,Germany,Low,Not sure,44,43,35,81.4,29.55,7,Critical Gap (>=65%),63.9,1
+GMHL_SYNTH_10K,UK,High,Yes,74,67,48,71.64,35.14,7,Critical Gap (>=65%),61.9,2
+GMHL_SYNTH_10K,Brazil,High,Not sure,38,35,25,71.43,34.21,5,Critical Gap (>=65%),65.11,3
+GMHL_SYNTH_10K,Other,High,Not sure,89,79,55,69.62,32.58,11,Critical Gap (>=65%),63.63,4
+GMHL_SYNTH_10K,Brazil,High,No,117,111,77,69.37,38.46,19,Critical Gap (>=65%),65.11,5
+GMHL_SYNTH_10K,Brazil,Middle,Yes,134,124,86,69.35,35.07,22,Critical Gap (>=65%),65.11,6
+GMHL_SYNTH_10K,Germany,Middle,Not sure,92,91,63,69.23,34.78,10,Critical Gap (>=65%),63.9,7
+GMHL_SYNTH_10K,UK,Low,Not sure,86,74,51,68.92,36.05,11,Critical Gap (>=65%),61.9,8
+GMHL_SYNTH_10K,Other,Low,No,334,304,207,68.09,35.33,32,Critical Gap (>=65%),63.63,9
+GMHL_SYNTH_10K,India,Middle,Not sure,198,184,125,67.93,31.31,19,Critical Gap (>=65%),64.41,10
+GMHL_SYNTH_10K,Brazil,Middle,Not sure,104,95,64,67.37,31.73,11,Critical Gap (>=65%),65.11,11
+GMHL_SYNTH_10K,Brazil,Low,Not sure,63,58,39,67.24,33.33,6,Critical Gap (>=65%),65.11,12
+GMHL_SYNTH_10K,India,High,Yes,117,106,71,66.98,34.19,8,Critical Gap (>=65%),64.41,13
+GMHL_SYNTH_10K,USA,Middle,Yes,306,289,192,66.44,33.01,31,Critical Gap (>=65%),63.14,14
+GMHL_SYNTH_10K,India,Middle,No,564,512,339,66.21,31.56,68,Critical Gap (>=65%),64.41,15
+GMHL_SYNTH_10K,USA,Low,Yes,168,159,105,66.04,32.74,23,Critical Gap (>=65%),63.14,16
+GMHL_SYNTH_10K,USA,High,No,280,262,173,66.03,28.93,36,Critical Gap (>=65%),63.14,17
+GMHL_SYNTH_10K,USA,Middle,Not sure,264,246,162,65.85,37.12,36,Critical Gap (>=65%),63.14,18
+GMHL_SYNTH_10K,Germany,High,Yes,44,38,25,65.79,40.91,4,Critical Gap (>=65%),63.9,19
+GMHL_SYNTH_10K,Germany,Middle,Yes,117,108,70,64.81,31.62,13,Elevated Gap (50-64%),63.9,20
+GMHL_SYNTH_10K,India,High,No,204,196,127,64.8,40.69,26,Elevated Gap (50-64%),64.41,21
+GMHL_SYNTH_10K,India,Low,No,340,314,202,64.33,30.88,36,Elevated Gap (50-64%),64.41,22
+GMHL_SYNTH_10K,Other,Middle,No,512,478,307,64.23,36.72,63,Elevated Gap (50-64%),63.63,23
+GMHL_SYNTH_10K,India,Low,Not sure,103,95,61,64.21,34.95,13,Elevated Gap (50-64%),64.41,24
+GMHL_SYNTH_10K,Other,High,No,221,195,125,64.1,33.03,27,Elevated Gap (50-64%),63.63,25
+GMHL_SYNTH_10K,Other,Middle,Not sure,188,178,114,64.04,38.83,16,Elevated Gap (50-64%),63.63,26
+GMHL_SYNTH_10K,India,Middle,Yes,288,275,176,64.0,32.29,32,Elevated Gap (50-64%),64.41,27
+GMHL_SYNTH_10K,USA,Middle,No,705,646,413,63.93,33.9,67,Elevated Gap (50-64%),63.14,28
+GMHL_SYNTH_10K,USA,Low,No,398,371,237,63.88,37.69,48,Elevated Gap (50-64%),63.14,29
+GMHL_SYNTH_10K,Other,Low,Not sure,123,112,71,63.39,34.15,10,Elevated Gap (50-64%),63.63,30
+GMHL_SYNTH_10K,Brazil,Low,Yes,78,70,44,62.86,28.21,11,Elevated Gap (50-64%),65.11,31
+GMHL_SYNTH_10K,UK,Middle,No,379,344,215,62.5,31.4,35,Elevated Gap (50-64%),61.9,32
+GMHL_SYNTH_10K,UK,Low,No,264,240,150,62.5,38.26,18,Elevated Gap (50-64%),61.9,33
+GMHL_SYNTH_10K,Germany,Low,No,173,162,101,62.35,31.79,20,Elevated Gap (50-64%),63.9,34
+GMHL_SYNTH_10K,India,Low,Yes,139,130,81,62.31,40.29,14,Elevated Gap (50-64%),64.41,35
+GMHL_SYNTH_10K,UK,Middle,Yes,188,174,108,62.07,31.38,20,Elevated Gap (50-64%),61.9,36
+GMHL_SYNTH_10K,Brazil,Middle,No,322,295,183,62.03,32.3,27,Elevated Gap (50-64%),65.11,37
+GMHL_SYNTH_10K,Germany,Middle,No,304,280,173,61.79,35.53,40,Elevated Gap (50-64%),63.9,38
+GMHL_SYNTH_10K,Germany,Low,Yes,64,60,37,61.67,32.81,6,Elevated Gap (50-64%),63.9,39
+GMHL_SYNTH_10K,USA,Low,Not sure,154,144,88,61.11,29.87,21,Elevated Gap (50-64%),63.14,40
+GMHL_SYNTH_10K,Brazil,Low,No,161,147,89,60.54,34.16,22,Elevated Gap (50-64%),65.11,41
+GMHL_SYNTH_10K,Other,High,Yes,95,86,52,60.47,46.32,9,Elevated Gap (50-64%),63.63,42
+GMHL_SYNTH_10K,UK,Low,Yes,120,106,64,60.38,24.17,12,Elevated Gap (50-64%),61.9,43
+GMHL_SYNTH_10K,UK,High,No,152,135,81,60.0,29.61,18,Elevated Gap (50-64%),61.9,44
+GMHL_SYNTH_10K,Other,Low,Yes,139,131,78,59.54,28.06,13,Elevated Gap (50-64%),63.63,45
+GMHL_SYNTH_10K,Other,Middle,Yes,244,223,132,59.19,34.43,29,Elevated Gap (50-64%),63.63,46
+GMHL_SYNTH_10K,India,High,Not sure,80,73,43,58.9,30.0,6,Elevated Gap (50-64%),64.41,47
+GMHL_SYNTH_10K,USA,High,Not sure,100,91,53,58.24,37.0,11,Elevated Gap (50-64%),63.14,48
+GMHL_SYNTH_10K,USA,High,Yes,144,134,76,56.72,38.19,10,Elevated Gap (50-64%),63.14,49
+GMHL_SYNTH_10K,Germany,High,No,96,87,49,56.32,23.96,9,Elevated Gap (50-64%),63.9,50
+GMHL_SYNTH_10K,Brazil,High,Yes,60,52,29,55.77,36.67,5,Elevated Gap (50-64%),65.11,51
+GMHL_SYNTH_10K,UK,Middle,Not sure,150,135,75,55.56,38.67,11,Elevated Gap (50-64%),61.9,52
+GMHL_SYNTH_10K,UK,High,Not sure,45,43,23,53.49,35.56,4,Elevated Gap (50-64%),61.9,53
+GMHL_SYNTH_10K,Germany,High,Not sure,34,29,15,51.72,35.29,2,Elevated Gap (50-64%),63.9,54

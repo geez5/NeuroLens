@@ -1,0 +1,4 @@
+cohort_id,source_dataset,ingested_records,has_longitudinal_visits,has_clinical_diagnosis_records,dated_assessments,clinical_cognitive_assessments,longitudinal_readiness_status,dated_coverage_pct,total_ingested_across_cohorts,longitudinal_priority_rank
+ADNI_PENDING_DUA,adni,0,1,1,0,0,Pending DUA Ingestion (ADNI Longitudinal Gap),,10374,1
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,10000,0,0,0,0,Cross-Sectional Only (No Visit Dates),0.0,10374,2
+SHL_OCC_374,sleep_health_and_lifestyle,374,0,0,0,0,Cross-Sectional Only (No Visit Dates),0.0,10374,3

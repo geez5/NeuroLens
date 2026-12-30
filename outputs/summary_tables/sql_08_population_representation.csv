@@ -1,0 +1,345 @@
+cohort_id,source_dataset,country,income_level,age_bracket,gender,group_n,cohort_total_n,cohort_share_pct,pooled_share_pct,representation_tier,subgroup_rank_in_cohort
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,25-34,Female,223,10000,2.23,2.15,Moderate Subgroup (1-4.9%),1
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,35-44,Female,188,10000,1.88,1.81,Moderate Subgroup (1-4.9%),2
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,25-34,Male,176,10000,1.76,1.7,Moderate Subgroup (1-4.9%),3
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,35-44,Male,172,10000,1.72,1.66,Moderate Subgroup (1-4.9%),4
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Middle,35-44,Female,169,10000,1.69,1.63,Moderate Subgroup (1-4.9%),5
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Middle,25-34,Female,152,10000,1.52,1.47,Moderate Subgroup (1-4.9%),6
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,35-44,Female,149,10000,1.49,1.44,Moderate Subgroup (1-4.9%),7
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Middle,25-34,Male,148,10000,1.48,1.43,Moderate Subgroup (1-4.9%),8
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,25-34,Male,147,10000,1.47,1.42,Moderate Subgroup (1-4.9%),9
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,25-34,Female,145,10000,1.45,1.4,Moderate Subgroup (1-4.9%),10
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Middle,35-44,Male,136,10000,1.36,1.31,Moderate Subgroup (1-4.9%),11
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,18-24,Female,133,10000,1.33,1.28,Moderate Subgroup (1-4.9%),12
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,35-44,Male,116,10000,1.16,1.12,Moderate Subgroup (1-4.9%),13
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,35-44,Female,116,10000,1.16,1.12,Moderate Subgroup (1-4.9%),13
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,35-44,Male,111,10000,1.11,1.07,Moderate Subgroup (1-4.9%),14
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,18-24,Male,110,10000,1.1,1.06,Moderate Subgroup (1-4.9%),15
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Middle,18-24,Female,106,10000,1.06,1.02,Moderate Subgroup (1-4.9%),16
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,25-34,Female,106,10000,1.06,1.02,Moderate Subgroup (1-4.9%),16
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Middle,18-24,Male,103,10000,1.03,0.99,Moderate Subgroup (1-4.9%),17
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,35-44,Female,101,10000,1.01,0.97,Moderate Subgroup (1-4.9%),18
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,25-34,Male,100,10000,1.0,0.96,Moderate Subgroup (1-4.9%),19
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,25-34,Male,95,10000,0.95,0.92,Underrepresented (<1%),20
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,18-24,Female,94,10000,0.94,0.91,Underrepresented (<1%),21
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Low,25-34,Male,93,10000,0.93,0.9,Underrepresented (<1%),22
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Low,35-44,Female,93,10000,0.93,0.9,Underrepresented (<1%),22
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Low,35-44,Female,91,10000,0.91,0.88,Underrepresented (<1%),23
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Low,35-44,Male,90,10000,0.9,0.87,Underrepresented (<1%),24
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,35-44,Male,90,10000,0.9,0.87,Underrepresented (<1%),24
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Middle,35-44,Male,89,10000,0.89,0.86,Underrepresented (<1%),25
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,45-54,Female,87,10000,0.87,0.84,Underrepresented (<1%),26
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,18-24,Male,86,10000,0.86,0.83,Underrepresented (<1%),27
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,25-34,Female,85,10000,0.85,0.82,Underrepresented (<1%),28
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Low,25-34,Female,83,10000,0.83,0.8,Underrepresented (<1%),29
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,25-34,Male,81,10000,0.81,0.78,Underrepresented (<1%),30
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Middle,45-54,Female,81,10000,0.81,0.78,Underrepresented (<1%),30
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Low,35-44,Female,81,10000,0.81,0.78,Underrepresented (<1%),30
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Middle,35-44,Female,80,10000,0.8,0.77,Underrepresented (<1%),31
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Low,35-44,Male,79,10000,0.79,0.76,Underrepresented (<1%),32
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,High,25-34,Male,79,10000,0.79,0.76,Underrepresented (<1%),32
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Middle,25-34,Male,77,10000,0.77,0.74,Underrepresented (<1%),33
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Low,25-34,Male,77,10000,0.77,0.74,Underrepresented (<1%),33
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,High,35-44,Female,77,10000,0.77,0.74,Underrepresented (<1%),33
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Middle,45-54,Male,76,10000,0.76,0.73,Underrepresented (<1%),34
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,18-24,Female,76,10000,0.76,0.73,Underrepresented (<1%),34
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,High,25-34,Female,76,10000,0.76,0.73,Underrepresented (<1%),34
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,45-54,Male,75,10000,0.75,0.72,Underrepresented (<1%),35
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,45-54,Male,75,10000,0.75,0.72,Underrepresented (<1%),35
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,18-24,Male,73,10000,0.73,0.7,Underrepresented (<1%),36
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,25-34,Female,72,10000,0.72,0.69,Underrepresented (<1%),37
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,High,35-44,Male,72,10000,0.72,0.69,Underrepresented (<1%),37
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Middle,25-34,Female,71,10000,0.71,0.68,Underrepresented (<1%),38
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,18-24,Female,71,10000,0.71,0.68,Underrepresented (<1%),38
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Low,25-34,Female,70,10000,0.7,0.67,Underrepresented (<1%),39
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,18-24,Male,70,10000,0.7,0.67,Underrepresented (<1%),39
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Low,25-34,Male,68,10000,0.68,0.66,Underrepresented (<1%),40
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,18-24,Male,65,10000,0.65,0.63,Underrepresented (<1%),41
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Low,25-34,Female,64,10000,0.64,0.62,Underrepresented (<1%),42
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,35-44,Male,63,10000,0.63,0.61,Underrepresented (<1%),43
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Low,18-24,Female,62,10000,0.62,0.6,Underrepresented (<1%),44
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,35-44,Female,62,10000,0.62,0.6,Underrepresented (<1%),44
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Low,35-44,Male,61,10000,0.61,0.59,Underrepresented (<1%),45
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,High,25-34,Male,59,10000,0.59,0.57,Underrepresented (<1%),46
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,35-44,Female,57,10000,0.57,0.55,Underrepresented (<1%),47
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,45-54,Female,57,10000,0.57,0.55,Underrepresented (<1%),47
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,High,35-44,Female,55,10000,0.55,0.53,Underrepresented (<1%),48
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,45-54,Female,55,10000,0.55,0.53,Underrepresented (<1%),48
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,25-34,Male,54,10000,0.54,0.52,Underrepresented (<1%),49
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Low,45-54,Male,54,10000,0.54,0.52,Underrepresented (<1%),49
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Low,45-54,Male,53,10000,0.53,0.51,Underrepresented (<1%),50
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Low,18-24,Male,53,10000,0.53,0.51,Underrepresented (<1%),50
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,45-54,Male,53,10000,0.53,0.51,Underrepresented (<1%),50
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,18-24,Female,52,10000,0.52,0.5,Underrepresented (<1%),51
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,High,35-44,Male,52,10000,0.52,0.5,Underrepresented (<1%),51
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,45-54,Female,51,10000,0.51,0.49,Underrepresented (<1%),52
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Low,18-24,Male,51,10000,0.51,0.49,Underrepresented (<1%),52
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,25-34,Female,50,10000,0.5,0.48,Underrepresented (<1%),53
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,45-54,Male,50,10000,0.5,0.48,Underrepresented (<1%),53
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,High,25-34,Female,49,10000,0.49,0.47,Underrepresented (<1%),54
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Middle,18-24,Female,48,10000,0.48,0.46,Underrepresented (<1%),55
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Middle,18-24,Male,48,10000,0.48,0.46,Underrepresented (<1%),55
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Low,18-24,Female,48,10000,0.48,0.46,Underrepresented (<1%),55
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,18-24,Female,47,10000,0.47,0.45,Underrepresented (<1%),56
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Low,18-24,Female,47,10000,0.47,0.45,Underrepresented (<1%),56
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,35-44,Male,46,10000,0.46,0.44,Underrepresented (<1%),57
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Low,45-54,Female,46,10000,0.46,0.44,Underrepresented (<1%),57
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,High,45-54,Male,46,10000,0.46,0.44,Underrepresented (<1%),57
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Low,25-34,Male,45,10000,0.45,0.43,Underrepresented (<1%),58
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Low,25-34,Male,45,10000,0.45,0.43,Underrepresented (<1%),58
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Low,35-44,Male,44,10000,0.44,0.42,Underrepresented (<1%),59
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,18-24,Male,44,10000,0.44,0.42,Underrepresented (<1%),59
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Middle,45-54,Male,43,10000,0.43,0.41,Underrepresented (<1%),60
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,High,18-24,Female,43,10000,0.43,0.41,Underrepresented (<1%),60
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,High,45-54,Female,43,10000,0.43,0.41,Underrepresented (<1%),60
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,High,35-44,Female,43,10000,0.43,0.41,Underrepresented (<1%),60
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,45-54,Female,43,10000,0.43,0.41,Underrepresented (<1%),60
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,High,18-24,Female,43,10000,0.43,0.41,Underrepresented (<1%),60
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,High,18-24,Male,43,10000,0.43,0.41,Underrepresented (<1%),60
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Low,25-34,Female,42,10000,0.42,0.4,Underrepresented (<1%),61
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Middle,45-54,Female,41,10000,0.41,0.4,Underrepresented (<1%),62
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,High,45-54,Female,40,10000,0.4,0.39,Underrepresented (<1%),63
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Low,18-24,Male,39,10000,0.39,0.38,Underrepresented (<1%),64
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Low,18-24,Female,38,10000,0.38,0.37,Underrepresented (<1%),65
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Low,25-34,Female,38,10000,0.38,0.37,Underrepresented (<1%),65
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Low,35-44,Female,37,10000,0.37,0.36,Underrepresented (<1%),66
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Low,35-44,Male,37,10000,0.37,0.36,Underrepresented (<1%),66
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Low,45-54,Female,37,10000,0.37,0.36,Underrepresented (<1%),66
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,High,35-44,Male,37,10000,0.37,0.36,Underrepresented (<1%),66
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Low,45-54,Female,37,10000,0.37,0.36,Underrepresented (<1%),66
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Low,45-54,Male,36,10000,0.36,0.35,Underrepresented (<1%),67
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,45-54,Female,35,10000,0.35,0.34,Underrepresented (<1%),68
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,High,25-34,Female,34,10000,0.34,0.33,Underrepresented (<1%),69
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,High,35-44,Female,34,10000,0.34,0.33,Underrepresented (<1%),69
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Low,35-44,Female,34,10000,0.34,0.33,Underrepresented (<1%),69
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,High,18-24,Male,34,10000,0.34,0.33,Underrepresented (<1%),69
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,High,25-34,Male,33,10000,0.33,0.32,Underrepresented (<1%),70
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,High,45-54,Male,33,10000,0.33,0.32,Underrepresented (<1%),70
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,High,18-24,Female,33,10000,0.33,0.32,Underrepresented (<1%),70
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,High,25-34,Female,33,10000,0.33,0.32,Underrepresented (<1%),70
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,High,35-44,Male,32,10000,0.32,0.31,Underrepresented (<1%),71
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,High,35-44,Female,31,10000,0.31,0.3,Underrepresented (<1%),72
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,45-54,Male,31,10000,0.31,0.3,Underrepresented (<1%),72
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Low,18-24,Male,30,10000,0.3,0.29,Underrepresented (<1%),73
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,High,25-34,Male,30,10000,0.3,0.29,Underrepresented (<1%),73
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Low,18-24,Male,29,10000,0.29,0.28,Underrepresented (<1%),74
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,High,35-44,Male,29,10000,0.29,0.28,Underrepresented (<1%),74
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Low,18-24,Female,28,10000,0.28,0.27,Underrepresented (<1%),75
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,High,18-24,Male,28,10000,0.28,0.27,Underrepresented (<1%),75
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,45-54,Male,27,10000,0.27,0.26,Underrepresented (<1%),76
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,55-64,Female,27,10000,0.27,0.26,Underrepresented (<1%),76
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,High,25-34,Female,25,10000,0.25,0.24,Underrepresented (<1%),77
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,55-64,Male,24,10000,0.24,0.23,Underrepresented (<1%),78
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Low,45-54,Female,22,10000,0.22,0.21,Underrepresented (<1%),79
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Middle,55-64,Female,22,10000,0.22,0.21,Underrepresented (<1%),79
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,55-64,Male,22,10000,0.22,0.21,Underrepresented (<1%),79
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,High,45-54,Female,22,10000,0.22,0.21,Underrepresented (<1%),79
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,High,18-24,Male,21,10000,0.21,0.2,Underrepresented (<1%),80
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,High,25-34,Male,21,10000,0.21,0.2,Underrepresented (<1%),80
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Low,45-54,Male,20,10000,0.2,0.19,Underrepresented (<1%),81
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,High,18-24,Male,19,10000,0.19,0.18,Underrepresented (<1%),82
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Low,45-54,Male,18,10000,0.18,0.17,Underrepresented (<1%),83
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Middle,55-64,Female,18,10000,0.18,0.17,Underrepresented (<1%),83
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,55-64,Female,18,10000,0.18,0.17,Underrepresented (<1%),83
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Middle,55-64,Male,16,10000,0.16,0.15,Underrepresented (<1%),84
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,55-64,Female,16,10000,0.16,0.15,Underrepresented (<1%),84
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,High,18-24,Female,15,10000,0.15,0.14,Underrepresented (<1%),85
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Low,45-54,Female,15,10000,0.15,0.14,Underrepresented (<1%),85
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,55-64,Female,15,10000,0.15,0.14,Underrepresented (<1%),85
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Low,55-64,Male,15,10000,0.15,0.14,Underrepresented (<1%),85
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,High,45-54,Male,15,10000,0.15,0.14,Underrepresented (<1%),85
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,High,45-54,Male,14,10000,0.14,0.13,Underrepresented (<1%),86
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Low,55-64,Male,14,10000,0.14,0.13,Underrepresented (<1%),86
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Middle,55-64,Male,13,10000,0.13,0.13,Underrepresented (<1%),87
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Middle,25-34,Non-binary,13,10000,0.13,0.13,Underrepresented (<1%),87
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,55-64,Male,13,10000,0.13,0.13,Underrepresented (<1%),87
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,High,55-64,Male,13,10000,0.13,0.13,Underrepresented (<1%),87
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,High,45-54,Female,12,10000,0.12,0.12,Underrepresented (<1%),88
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,High,45-54,Male,12,10000,0.12,0.12,Underrepresented (<1%),88
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,18-24,Non-binary,12,10000,0.12,0.12,Underrepresented (<1%),88
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,35-44,Non-binary,12,10000,0.12,0.12,Underrepresented (<1%),88
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,High,45-54,Female,11,10000,0.11,0.11,Underrepresented (<1%),89
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Middle,35-44,Non-binary,11,10000,0.11,0.11,Underrepresented (<1%),89
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Low,55-64,Female,11,10000,0.11,0.11,Underrepresented (<1%),89
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,25-34,Non-binary,11,10000,0.11,0.11,Underrepresented (<1%),89
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,35-44,Non-binary,11,10000,0.11,0.11,Underrepresented (<1%),89
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,High,55-64,Female,11,10000,0.11,0.11,Underrepresented (<1%),89
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Low,55-64,Female,10,10000,0.1,0.1,Underrepresented (<1%),90
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,High,18-24,Female,10,10000,0.1,0.1,Underrepresented (<1%),90
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Low,55-64,Female,9,10000,0.09,0.09,Underrepresented (<1%),91
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,35-44,Non-binary,9,10000,0.09,0.09,Underrepresented (<1%),91
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Low,55-64,Female,9,10000,0.09,0.09,Underrepresented (<1%),91
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,25-34,Non-binary,9,10000,0.09,0.09,Underrepresented (<1%),91
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,55-64,Female,8,10000,0.08,0.08,Underrepresented (<1%),92
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Middle,18-24,Non-binary,8,10000,0.08,0.08,Underrepresented (<1%),92
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,18-24,Non-binary,8,10000,0.08,0.08,Underrepresented (<1%),92
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Low,55-64,Male,8,10000,0.08,0.08,Underrepresented (<1%),92
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,45-54,Non-binary,8,10000,0.08,0.08,Underrepresented (<1%),92
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,55-64,Male,8,10000,0.08,0.08,Underrepresented (<1%),92
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,65+,Female,8,10000,0.08,0.08,Underrepresented (<1%),92
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,High,55-64,Female,7,10000,0.07,0.07,Underrepresented (<1%),93
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Low,18-24,Non-binary,7,10000,0.07,0.07,Underrepresented (<1%),93
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Low,55-64,Male,7,10000,0.07,0.07,Underrepresented (<1%),93
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Low,18-24,Non-binary,7,10000,0.07,0.07,Underrepresented (<1%),93
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,25-34,Non-binary,7,10000,0.07,0.07,Underrepresented (<1%),93
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,25-34,Non-binary,7,10000,0.07,0.07,Underrepresented (<1%),93
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,55-64,Female,7,10000,0.07,0.07,Underrepresented (<1%),93
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,55-64,Male,7,10000,0.07,0.07,Underrepresented (<1%),93
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,65+,Female,7,10000,0.07,0.07,Underrepresented (<1%),93
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,35-44,Non-binary,7,10000,0.07,0.07,Underrepresented (<1%),93
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,High,55-64,Male,7,10000,0.07,0.07,Underrepresented (<1%),93
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Low,55-64,Male,6,10000,0.06,0.06,Underrepresented (<1%),94
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,18-24,Non-binary,6,10000,0.06,0.06,Underrepresented (<1%),94
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Low,55-64,Female,6,10000,0.06,0.06,Underrepresented (<1%),94
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,55-64,Male,6,10000,0.06,0.06,Underrepresented (<1%),94
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,High,55-64,Female,6,10000,0.06,0.06,Underrepresented (<1%),94
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,High,55-64,Male,6,10000,0.06,0.06,Underrepresented (<1%),94
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,18-24,Prefer not to say,6,10000,0.06,0.06,Underrepresented (<1%),94
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Low,25-34,Non-binary,6,10000,0.06,0.06,Underrepresented (<1%),94
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,High,25-34,Non-binary,6,10000,0.06,0.06,Underrepresented (<1%),94
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,25-34,Prefer not to say,6,10000,0.06,0.06,Underrepresented (<1%),94
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Middle,25-34,Prefer not to say,5,10000,0.05,0.05,Underrepresented (<1%),95
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Middle,35-44,Non-binary,5,10000,0.05,0.05,Underrepresented (<1%),95
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,35-44,Non-binary,5,10000,0.05,0.05,Underrepresented (<1%),95
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,High,55-64,Female,5,10000,0.05,0.05,Underrepresented (<1%),95
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Low,35-44,Non-binary,5,10000,0.05,0.05,Underrepresented (<1%),95
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,18-24,Non-binary,5,10000,0.05,0.05,Underrepresented (<1%),95
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,High,25-34,Non-binary,5,10000,0.05,0.05,Underrepresented (<1%),95
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Low,25-34,Non-binary,5,10000,0.05,0.05,Underrepresented (<1%),95
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,25-34,Prefer not to say,5,10000,0.05,0.05,Underrepresented (<1%),95
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,25-34,Prefer not to say,5,10000,0.05,0.05,Underrepresented (<1%),95
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,45-54,Non-binary,5,10000,0.05,0.05,Underrepresented (<1%),95
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Middle,18-24,Non-binary,4,10000,0.04,0.04,Underrepresented (<1%),96
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Middle,25-34,Non-binary,4,10000,0.04,0.04,Underrepresented (<1%),96
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,High,35-44,Prefer not to say,4,10000,0.04,0.04,Underrepresented (<1%),96
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Middle,35-44,Prefer not to say,4,10000,0.04,0.04,Underrepresented (<1%),96
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Low,35-44,Non-binary,4,10000,0.04,0.04,Underrepresented (<1%),96
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,65+,Female,4,10000,0.04,0.04,Underrepresented (<1%),96
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,High,18-24,Non-binary,4,10000,0.04,0.04,Underrepresented (<1%),96
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Low,25-34,Non-binary,4,10000,0.04,0.04,Underrepresented (<1%),96
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,High,35-44,Prefer not to say,4,10000,0.04,0.04,Underrepresented (<1%),96
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Low,45-54,Non-binary,4,10000,0.04,0.04,Underrepresented (<1%),96
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Middle,65+,Male,4,10000,0.04,0.04,Underrepresented (<1%),96
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,45-54,Non-binary,4,10000,0.04,0.04,Underrepresented (<1%),96
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Low,35-44,Non-binary,4,10000,0.04,0.04,Underrepresented (<1%),96
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,High,45-54,Non-binary,4,10000,0.04,0.04,Underrepresented (<1%),96
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,High,55-64,Female,4,10000,0.04,0.04,Underrepresented (<1%),96
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,High,18-24,Non-binary,4,10000,0.04,0.04,Underrepresented (<1%),96
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,High,35-44,Non-binary,4,10000,0.04,0.04,Underrepresented (<1%),96
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Low,35-44,Non-binary,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,High,45-54,Non-binary,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,High,65+,Male,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,45-54,Non-binary,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Low,18-24,Prefer not to say,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,High,25-34,Non-binary,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Low,35-44,Prefer not to say,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Middle,45-54,Non-binary,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Low,65+,Male,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Low,18-24,Prefer not to say,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Low,25-34,Prefer not to say,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,35-44,Non-binary,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Low,35-44,Non-binary,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,45-54,Non-binary,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,High,18-24,Non-binary,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Low,25-34,Prefer not to say,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Low,35-44,Prefer not to say,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,45-54,Non-binary,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,45-54,Prefer not to say,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,High,65+,Female,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,35-44,Prefer not to say,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,35-44,Prefer not to say,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,High,45-54,Non-binary,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,45-54,Prefer not to say,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,High,55-64,Non-binary,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,65+,Male,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,65+,Male,3,10000,0.03,0.03,Underrepresented (<1%),97
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,High,18-24,Non-binary,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Low,25-34,Prefer not to say,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,High,35-44,Non-binary,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Low,45-54,Prefer not to say,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Middle,45-54,Prefer not to say,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Middle,65+,Female,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,25-34,Non-binary,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Low,45-54,Non-binary,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,45-54,Prefer not to say,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,High,55-64,Non-binary,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,High,18-24,Prefer not to say,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,High,25-34,Prefer not to say,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Low,25-34,Prefer not to say,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Middle,25-34,Prefer not to say,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,High,35-44,Non-binary,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,High,45-54,Non-binary,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Middle,65+,Female,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,18-24,Prefer not to say,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,25-34,Prefer not to say,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,25-34,Prefer not to say,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Low,65+,Male,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,High,35-44,Non-binary,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,35-44,Prefer not to say,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Low,45-54,Non-binary,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,65+,Female,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,18-24,Prefer not to say,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,18-24,Prefer not to say,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,45-54,Prefer not to say,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,High,65+,Female,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,65+,Female,2,10000,0.02,0.02,Underrepresented (<1%),98
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Low,25-34,Non-binary,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Low,35-44,Prefer not to say,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Low,45-54,Non-binary,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Middle,45-54,Non-binary,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,High,45-54,Prefer not to say,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,High,55-64,Male,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Low,55-64,Non-binary,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,High,65+,Female,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Low,65+,Female,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Low,65+,Male,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Brazil,Middle,65+,Male,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Low,18-24,Non-binary,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Low,18-24,Prefer not to say,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,18-24,Prefer not to say,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,High,25-34,Non-binary,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Low,25-34,Non-binary,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,25-34,Prefer not to say,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,High,35-44,Non-binary,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,35-44,Prefer not to say,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,High,45-54,Non-binary,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,High,55-64,Male,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Low,55-64,Non-binary,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,55-64,Non-binary,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,High,65+,Female,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Low,65+,Female,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Low,65+,Male,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Germany,Middle,65+,Male,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,High,45-54,Prefer not to say,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Middle,45-54,Prefer not to say,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,Middle,55-64,Non-binary,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,India,High,65+,Male,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,18-24,Non-binary,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,35-44,Prefer not to say,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Low,35-44,Prefer not to say,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,35-44,Prefer not to say,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,45-54,Prefer not to say,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,55-64,Prefer not to say,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,65+,Female,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Low,65+,Female,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,High,65+,Male,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,65+,Male,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Low,65+,Non-binary,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,Other,Middle,65+,Non-binary,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,High,18-24,Prefer not to say,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,High,45-54,Prefer not to say,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,55-64,Non-binary,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Low,65+,Male,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,UK,Middle,65+,Male,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,18-24,Non-binary,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,High,18-24,Prefer not to say,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Low,55-64,Non-binary,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,Middle,55-64,Prefer not to say,1,10000,0.01,0.01,Underrepresented (<1%),99
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,USA,High,65+,Male,1,10000,0.01,0.01,Underrepresented (<1%),99
+SHL_OCC_374,sleep_health_and_lifestyle,Not Collected,Not Collected,35-44,Male,112,374,29.95,1.08,Well-Represented (>=5%),1
+SHL_OCC_374,sleep_health_and_lifestyle,Not Collected,Not Collected,45-54,Female,85,374,22.73,0.82,Well-Represented (>=5%),2
+SHL_OCC_374,sleep_health_and_lifestyle,Not Collected,Not Collected,25-34,Male,73,374,19.52,0.7,Well-Represented (>=5%),3
+SHL_OCC_374,sleep_health_and_lifestyle,Not Collected,Not Collected,35-44,Female,56,374,14.97,0.54,Well-Represented (>=5%),4
+SHL_OCC_374,sleep_health_and_lifestyle,Not Collected,Not Collected,55-64,Female,35,374,9.36,0.34,Well-Represented (>=5%),5
+SHL_OCC_374,sleep_health_and_lifestyle,Not Collected,Not Collected,25-34,Female,9,374,2.41,0.09,Moderate Subgroup (1-4.9%),6
+SHL_OCC_374,sleep_health_and_lifestyle,Not Collected,Not Collected,45-54,Male,4,374,1.07,0.04,Moderate Subgroup (1-4.9%),7

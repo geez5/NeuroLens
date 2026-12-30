@@ -1,0 +1,49 @@
+cohort_id,condition_label,concept_id,standardized_symptom,equivalence_tier,observation_count,mean_normalized_severity,elevated_pct,overlap_intensity_band,adhd_conceptual_link,anxiety_conceptual_link,depression_conceptual_link,sleep_disorder_conceptual_link,condition_mean_elevated_pct,symptom_rank_within_condition
+GMHL_SYNTH_10K,No Reported Condition,SYM_SLEEP_DISTURBANCE,Sleep disturbance,partially_equivalent,607,0.488,43.66,Moderate Overlap (25-49%),Mapped,Mapped,Mapped,Mapped (primary),39.01,1
+GMHL_SYNTH_10K,No Reported Condition,SYM_ANHEDONIA,Anhedonia / loss of interest,non_equivalent,607,0.4745,43.16,Moderate Overlap (25-49%),Unmapped,Unmapped / Secondary,Mapped (primary),Unmapped,39.01,2
+GMHL_SYNTH_10K,No Reported Condition,SYM_MOOD_LABILITY,Mood lability,non_equivalent,607,0.4771,42.67,Moderate Overlap (25-49%),Mapped (emotional dysregulation),Unmapped / Secondary,Mapped (bipolar/atypical),Unmapped,39.01,3
+GMHL_SYNTH_10K,No Reported Condition,SYM_IRRITABILITY,Irritability,non_equivalent,607,0.4731,42.5,Moderate Overlap (25-49%),Mapped,Mapped,Mapped,Mapped (daytime sequela),39.01,4
+GMHL_SYNTH_10K,No Reported Condition,SYM_WORTHLESSNESS,Worthlessness / negative self-view,non_equivalent,607,0.4621,41.19,Moderate Overlap (25-49%),Unmapped,Unmapped / Secondary,Mapped,Unmapped,39.01,5
+GMHL_SYNTH_10K,No Reported Condition,SYM_COMPULSIONS,Compulsive behavior,non_equivalent,607,0.4593,40.86,Moderate Overlap (25-49%),Unmapped,Unmapped,Unmapped,Unmapped,39.01,6
+GMHL_SYNTH_10K,No Reported Condition,SYM_OBSESSIONS,Obsessive thoughts,non_equivalent,607,0.4591,38.55,Moderate Overlap (25-49%),Unmapped,Mapped (overlap),Unmapped / Rumination,Unmapped,39.01,7
+GMHL_SYNTH_10K,No Reported Condition,SYM_APPETITE,Appetite disturbance,non_equivalent,607,0.446,38.55,Moderate Overlap (25-49%),Unmapped,Unmapped,Mapped,Unmapped,39.01,8
+GMHL_SYNTH_10K,No Reported Condition,SYM_ANXIETY,Anxiety / nervousness,non_equivalent,607,0.4458,38.39,Moderate Overlap (25-49%),Unmapped / Comorbid,Mapped (primary),Mapped (anxious distress),Mapped (hyperarousal),39.01,9
+GMHL_SYNTH_10K,No Reported Condition,SYM_FATIGUE,Fatigue / low energy,non_equivalent,607,0.4568,38.06,Moderate Overlap (25-49%),Unmapped / Secondary,Mapped,Mapped,Mapped,39.01,10
+GMHL_SYNTH_10K,No Reported Condition,SYM_CONC_DIFF,Concentration difficulty,non_equivalent,607,0.4544,36.57,Moderate Overlap (25-49%),Mapped,Mapped,Mapped,Mapped (secondary),39.01,11
+GMHL_SYNTH_10K,No Reported Condition,SYM_DEPR_MOOD,Depressed mood / sadness,non_equivalent,607,0.4334,35.58,Moderate Overlap (25-49%),Unmapped,Mapped (comorbid distress),Mapped (primary),Unmapped / Secondary,39.01,12
+GMHL_SYNTH_10K,No Reported Condition,SYM_LONELINESS,Loneliness,non_equivalent,607,0.4485,34.1,Moderate Overlap (25-49%),Unmapped,Unmapped,Unmapped,Unmapped,39.01,13
+GMHL_SYNTH_10K,No Reported Condition,SYM_STRESS_PERCEIVED,Perceived stress,partially_equivalent,607,0.4443,32.29,Moderate Overlap (25-49%),Unmapped,Mapped,Mapped,Mapped,39.01,14
+GMHL_SYNTH_10K,Self-Reported Mental Health Issue (No Prior Dx),SYM_MOOD_LABILITY,Mood lability,non_equivalent,6913,0.5068,46.3,Moderate Overlap (25-49%),Mapped (emotional dysregulation),Unmapped / Secondary,Mapped (bipolar/atypical),Unmapped,45.05,1
+GMHL_SYNTH_10K,Self-Reported Mental Health Issue (No Prior Dx),SYM_IRRITABILITY,Irritability,non_equivalent,6913,0.5041,46.23,Moderate Overlap (25-49%),Mapped,Mapped,Mapped,Mapped (daytime sequela),45.05,2
+GMHL_SYNTH_10K,Self-Reported Mental Health Issue (No Prior Dx),SYM_SLEEP_DISTURBANCE,Sleep disturbance,partially_equivalent,6913,0.5032,46.2,Moderate Overlap (25-49%),Mapped,Mapped,Mapped,Mapped (primary),45.05,3
+GMHL_SYNTH_10K,Self-Reported Mental Health Issue (No Prior Dx),SYM_WORTHLESSNESS,Worthlessness / negative self-view,non_equivalent,6913,0.5027,46.1,Moderate Overlap (25-49%),Unmapped,Unmapped / Secondary,Mapped,Unmapped,45.05,4
+GMHL_SYNTH_10K,Self-Reported Mental Health Issue (No Prior Dx),SYM_DEPR_MOOD,Depressed mood / sadness,non_equivalent,6913,0.5053,46.0,Moderate Overlap (25-49%),Unmapped,Mapped (comorbid distress),Mapped (primary),Unmapped / Secondary,45.05,5
+GMHL_SYNTH_10K,Self-Reported Mental Health Issue (No Prior Dx),SYM_FATIGUE,Fatigue / low energy,non_equivalent,6913,0.5025,45.93,Moderate Overlap (25-49%),Unmapped / Secondary,Mapped,Mapped,Mapped,45.05,6
+GMHL_SYNTH_10K,Self-Reported Mental Health Issue (No Prior Dx),SYM_APPETITE,Appetite disturbance,non_equivalent,6913,0.5027,45.81,Moderate Overlap (25-49%),Unmapped,Unmapped,Mapped,Unmapped,45.05,7
+GMHL_SYNTH_10K,Self-Reported Mental Health Issue (No Prior Dx),SYM_CONC_DIFF,Concentration difficulty,non_equivalent,6913,0.501,45.77,Moderate Overlap (25-49%),Mapped,Mapped,Mapped,Mapped (secondary),45.05,8
+GMHL_SYNTH_10K,Self-Reported Mental Health Issue (No Prior Dx),SYM_ANXIETY,Anxiety / nervousness,non_equivalent,6913,0.5034,45.73,Moderate Overlap (25-49%),Unmapped / Comorbid,Mapped (primary),Mapped (anxious distress),Mapped (hyperarousal),45.05,9
+GMHL_SYNTH_10K,Self-Reported Mental Health Issue (No Prior Dx),SYM_COMPULSIONS,Compulsive behavior,non_equivalent,6913,0.4989,45.68,Moderate Overlap (25-49%),Unmapped,Unmapped,Unmapped,Unmapped,45.05,10
+GMHL_SYNTH_10K,Self-Reported Mental Health Issue (No Prior Dx),SYM_ANHEDONIA,Anhedonia / loss of interest,non_equivalent,6913,0.5027,45.35,Moderate Overlap (25-49%),Unmapped,Unmapped / Secondary,Mapped (primary),Unmapped,45.05,11
+GMHL_SYNTH_10K,Self-Reported Mental Health Issue (No Prior Dx),SYM_OBSESSIONS,Obsessive thoughts,non_equivalent,6913,0.4969,45.0,Moderate Overlap (25-49%),Unmapped,Mapped (overlap),Unmapped / Rumination,Unmapped,45.05,12
+GMHL_SYNTH_10K,Self-Reported Mental Health Issue (No Prior Dx),SYM_STRESS_PERCEIVED,Perceived stress,partially_equivalent,6913,0.504,40.84,Moderate Overlap (25-49%),Unmapped,Mapped,Mapped,Mapped,45.05,13
+GMHL_SYNTH_10K,Self-Reported Mental Health Issue (No Prior Dx),SYM_LONELINESS,Loneliness,non_equivalent,6913,0.4975,39.72,Moderate Overlap (25-49%),Unmapped,Unmapped,Unmapped,Unmapped,45.05,14
+GMHL_SYNTH_10K,Self-Reported Prior Diagnosis,SYM_ANHEDONIA,Anhedonia / loss of interest,non_equivalent,2480,0.506,47.06,Moderate Overlap (25-49%),Unmapped,Unmapped / Secondary,Mapped (primary),Unmapped,44.38,1
+GMHL_SYNTH_10K,Self-Reported Prior Diagnosis,SYM_FATIGUE,Fatigue / low energy,non_equivalent,2480,0.505,46.33,Moderate Overlap (25-49%),Unmapped / Secondary,Mapped,Mapped,Mapped,44.38,2
+GMHL_SYNTH_10K,Self-Reported Prior Diagnosis,SYM_MOOD_LABILITY,Mood lability,non_equivalent,2480,0.5035,46.17,Moderate Overlap (25-49%),Mapped (emotional dysregulation),Unmapped / Secondary,Mapped (bipolar/atypical),Unmapped,44.38,3
+GMHL_SYNTH_10K,Self-Reported Prior Diagnosis,SYM_ANXIETY,Anxiety / nervousness,non_equivalent,2480,0.4988,45.48,Moderate Overlap (25-49%),Unmapped / Comorbid,Mapped (primary),Mapped (anxious distress),Mapped (hyperarousal),44.38,4
+GMHL_SYNTH_10K,Self-Reported Prior Diagnosis,SYM_COMPULSIONS,Compulsive behavior,non_equivalent,2480,0.4969,45.48,Moderate Overlap (25-49%),Unmapped,Unmapped,Unmapped,Unmapped,44.38,5
+GMHL_SYNTH_10K,Self-Reported Prior Diagnosis,SYM_IRRITABILITY,Irritability,non_equivalent,2480,0.5081,45.44,Moderate Overlap (25-49%),Mapped,Mapped,Mapped,Mapped (daytime sequela),44.38,6
+GMHL_SYNTH_10K,Self-Reported Prior Diagnosis,SYM_DEPR_MOOD,Depressed mood / sadness,non_equivalent,2480,0.4974,44.92,Moderate Overlap (25-49%),Unmapped,Mapped (comorbid distress),Mapped (primary),Unmapped / Secondary,44.38,7
+GMHL_SYNTH_10K,Self-Reported Prior Diagnosis,SYM_WORTHLESSNESS,Worthlessness / negative self-view,non_equivalent,2480,0.4952,44.56,Moderate Overlap (25-49%),Unmapped,Unmapped / Secondary,Mapped,Unmapped,44.38,8
+GMHL_SYNTH_10K,Self-Reported Prior Diagnosis,SYM_SLEEP_DISTURBANCE,Sleep disturbance,partially_equivalent,2480,0.4944,44.52,Moderate Overlap (25-49%),Mapped,Mapped,Mapped,Mapped (primary),44.38,9
+GMHL_SYNTH_10K,Self-Reported Prior Diagnosis,SYM_APPETITE,Appetite disturbance,non_equivalent,2480,0.4929,43.99,Moderate Overlap (25-49%),Unmapped,Unmapped,Mapped,Unmapped,44.38,10
+GMHL_SYNTH_10K,Self-Reported Prior Diagnosis,SYM_OBSESSIONS,Obsessive thoughts,non_equivalent,2480,0.4952,43.95,Moderate Overlap (25-49%),Unmapped,Mapped (overlap),Unmapped / Rumination,Unmapped,44.38,11
+GMHL_SYNTH_10K,Self-Reported Prior Diagnosis,SYM_CONC_DIFF,Concentration difficulty,non_equivalent,2480,0.4887,43.55,Moderate Overlap (25-49%),Mapped,Mapped,Mapped,Mapped (secondary),44.38,12
+GMHL_SYNTH_10K,Self-Reported Prior Diagnosis,SYM_STRESS_PERCEIVED,Perceived stress,partially_equivalent,2480,0.4997,40.12,Moderate Overlap (25-49%),Unmapped,Mapped,Mapped,Mapped,44.38,13
+GMHL_SYNTH_10K,Self-Reported Prior Diagnosis,SYM_LONELINESS,Loneliness,non_equivalent,2480,0.4971,39.76,Moderate Overlap (25-49%),Unmapped,Unmapped,Unmapped,Unmapped,44.38,14
+SHL_OCC_374,Insomnia,SYM_STRESS_PERCEIVED,Perceived stress,partially_equivalent,77,0.5411,57.14,High Overlap (>=50% elevated),Unmapped,Mapped,Mapped,Mapped,31.82,1
+SHL_OCC_374,Insomnia,SYM_SLEEP_DISTURBANCE,Sleep disturbance,partially_equivalent,77,0.3852,6.49,Lower Overlap (<25%),Mapped,Mapped,Mapped,Mapped (primary),31.82,2
+SHL_OCC_374,No Reported Condition,SYM_STRESS_PERCEIVED,Perceived stress,partially_equivalent,219,0.4571,16.44,Lower Overlap (<25%),Unmapped,Mapped,Mapped,Mapped,8.22,1
+SHL_OCC_374,No Reported Condition,SYM_SLEEP_DISTURBANCE,Sleep disturbance,partially_equivalent,219,0.2638,0.0,Lower Overlap (<25%),Mapped,Mapped,Mapped,Mapped (primary),8.22,2
+SHL_OCC_374,Sleep Apnea,SYM_STRESS_PERCEIVED,Perceived stress,partially_equivalent,78,0.5185,51.28,High Overlap (>=50% elevated),Unmapped,Mapped,Mapped,Mapped,30.13,1
+SHL_OCC_374,Sleep Apnea,SYM_SLEEP_DISTURBANCE,Sleep disturbance,partially_equivalent,78,0.3105,8.97,Lower Overlap (<25%),Mapped,Mapped,Mapped,Mapped (primary),30.13,2

@@ -1,0 +1,17 @@
+cohort_id,source_dataset,field_name,total_records,missing_count,missing_pct,missingness_mechanism,mean_core_completeness_pct,total_missing_across_all_cohorts,missingness_rank_in_cohort
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,assessment_date,10000,10000,100.0,Structural Non-Collection (100%),100.0,10374,1
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,comorbidity_count,10000,10000,100.0,Structural Non-Collection (100%),100.0,10374,2
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,occupation,10000,10000,100.0,Structural Non-Collection (100%),100.0,10000,3
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,country,10000,0,0.0,Complete (0%),100.0,374,4
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,ever_sought_treatment,10000,0,0.0,Complete (0%),100.0,374,5
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,income_level,10000,0,0.0,Complete (0%),100.0,374,6
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,screen_time_hours_day,10000,0,0.0,Complete (0%),100.0,374,7
+GMHL_SYNTH_10K,global_mental_health_and_lifestyle,symptom_burden,10000,0,0.0,Complete (0%),100.0,374,8
+SHL_OCC_374,sleep_health_and_lifestyle,assessment_date,374,374,100.0,Structural Non-Collection (100%),100.0,10374,1
+SHL_OCC_374,sleep_health_and_lifestyle,comorbidity_count,374,374,100.0,Structural Non-Collection (100%),100.0,10374,2
+SHL_OCC_374,sleep_health_and_lifestyle,country,374,374,100.0,Structural Non-Collection (100%),100.0,374,3
+SHL_OCC_374,sleep_health_and_lifestyle,ever_sought_treatment,374,374,100.0,Structural Non-Collection (100%),100.0,374,4
+SHL_OCC_374,sleep_health_and_lifestyle,income_level,374,374,100.0,Structural Non-Collection (100%),100.0,374,5
+SHL_OCC_374,sleep_health_and_lifestyle,screen_time_hours_day,374,374,100.0,Structural Non-Collection (100%),100.0,374,6
+SHL_OCC_374,sleep_health_and_lifestyle,symptom_burden,374,374,100.0,Structural Non-Collection (100%),100.0,374,7
+SHL_OCC_374,sleep_health_and_lifestyle,occupation,374,0,0.0,Complete (0%),100.0,10000,8

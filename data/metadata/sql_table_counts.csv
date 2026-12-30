@@ -1,0 +1,11 @@
+table_name,row_count
+cohorts,3
+patients,10374
+assessments,10374
+conditions,10374
+symptoms,150748
+symptom_mappings,27
+lifestyle,10374
+treatment,10374
+cognitive_assessments,0
+data_quality,10374
