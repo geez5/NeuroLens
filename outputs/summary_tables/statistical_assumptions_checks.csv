@@ -1,8 +1,8 @@
 cohort,variable,n,skewness,kurtosis,normality_test,normality_stat,normality_p,normal_at_alpha_0_05
-GMHL_SYNTH_10K,symptom_burden,10000,-0.028,-0.027,D'Agostino-Pearson,1.5572,0.4590387786520186,True
+GMHL_SYNTH_10K,symptom_burden,10000,-0.028,-0.027,D'Agostino-Pearson,1.5572,0.4590387786520187,True
 GMHL_SYNTH_10K,sleep_hours_harmonized,10000,-0.012,-0.113,D'Agostino-Pearson,6.0955,0.047466467080972415,False
 GMHL_SYNTH_10K,stress_norm,10000,-0.007,-1.231,D'Agostino-Pearson,11825.2821,0.0,False
-SHL_OCC_374,sleep_hours_harmonized,374,0.037,-1.285,Shapiro-Wilk,0.9358,1.2678283000991692e-11,False
-SHL_OCC_374,sleep_impairment_norm,374,0.207,-0.754,Shapiro-Wilk,0.8939,1.882810872185283e-15,False
-SHL_OCC_374,stress_norm,374,0.154,-1.326,Shapiro-Wilk,0.8909,1.1086919424090206e-15,False
+SHL_OCC_374,sleep_hours_harmonized,374,0.037,-1.285,Shapiro-Wilk,0.9358,1.2678280507719566e-11,False
+SHL_OCC_374,sleep_impairment_norm,374,0.207,-0.754,Shapiro-Wilk,0.8939,1.8828107570768134e-15,False
+SHL_OCC_374,stress_norm,374,0.154,-1.326,Shapiro-Wilk,0.8909,1.1086917896241984e-15,False
 SHL_OCC_374,sleep_hours_harmonized ~ condition_label,374,,,Levene Variance Test,60.25,2.194104175624329e-23,False

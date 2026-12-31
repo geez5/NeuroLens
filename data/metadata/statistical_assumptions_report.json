@@ -8,7 +8,7 @@
       "kurtosis": -0.027,
       "normality_test": "D'Agostino-Pearson",
       "normality_stat": 1.5572,
-      "normality_p": 0.4590387786520186,
+      "normality_p": 0.4590387786520187,
       "normal_at_alpha_0_05": true
     },
     {
@@ -41,7 +41,7 @@
       "kurtosis": -1.285,
       "normality_test": "Shapiro-Wilk",
       "normality_stat": 0.9358,
-      "normality_p": 1.2678283000991692e-11,
+      "normality_p": 1.2678280507719566e-11,
       "normal_at_alpha_0_05": false
     },
     {
@@ -52,7 +52,7 @@
       "kurtosis": -0.754,
       "normality_test": "Shapiro-Wilk",
       "normality_stat": 0.8939,
-      "normality_p": 1.882810872185283e-15,
+      "normality_p": 1.8828107570768134e-15,
       "normal_at_alpha_0_05": false
     },
     {
@@ -63,7 +63,7 @@
       "kurtosis": -1.326,
       "normality_test": "Shapiro-Wilk",
       "normality_stat": 0.8909,
-      "normality_p": 1.1086919424090206e-15,
+      "normality_p": 1.1086917896241984e-15,
       "normal_at_alpha_0_05": false
     },
     {
