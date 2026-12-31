@@ -95,6 +95,39 @@ def ingest_raw_csv(spark, csv_path: Path, schema):
     )
 
 
+def _has_windows_hadoop_winutils() -> bool:
+    """Return True on non-Windows OS or when HADOOP_HOME provides winutils.exe and hadoop.dll."""
+    if os.name != "nt":
+        return True
+    hadoop_home = os.environ.get("HADOOP_HOME", "").strip()
+    if not hadoop_home:
+        return False
+    bin_dir = Path(hadoop_home) / "bin"
+    return (bin_dir / "winutils.exe").exists() and (bin_dir / "hadoop.dll").exists()
+
+
+def _export_via_pandas(df, parquet_dir: Path, csv_dir: Path, output_subdir: str) -> None:
+    """Write Spark DataFrame outputs via pandas/pyarrow when Windows Hadoop winutils is unavailable."""
+    for target_dir in (parquet_dir, csv_dir):
+        shutil.rmtree(target_dir / "_temporary", ignore_errors=True)
+        target_dir.mkdir(parents=True, exist_ok=True)
+
+    pdf = df.toPandas()
+    pdf.to_parquet(parquet_dir / f"{output_subdir}.parquet", index=False)
+
+    array_cols = [
+        field.name for field in df.schema.fields if field.dataType.typeName() == "array"
+    ]
+    csv_pdf = pdf.copy()
+    for col in array_cols:
+        csv_pdf[col] = csv_pdf[col].apply(
+            lambda v: "|".join(str(x) for x in v)
+            if isinstance(v, (list, tuple)) or hasattr(v, "__iter__") and not isinstance(v, (str, bytes))
+            else ("" if v is None else str(v))
+        )
+    csv_pdf.to_csv(csv_dir / f"{output_subdir}.csv", index=False)
+
+
 def export_cleaned_dataset(df, processed_root: Path, output_subdir: str) -> dict[str, Path]:
     """Export cleaned Spark DataFrame as both Parquet and CSV (plus array-stringified CSV)."""
     from pyspark.sql import functions as F
@@ -104,16 +137,37 @@ def export_cleaned_dataset(df, processed_root: Path, output_subdir: str) -> dict
     csv_dir = out_dir / "csv"
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    df.write.mode("overwrite").parquet(str(parquet_dir))
+    if not _has_windows_hadoop_winutils():
+        _export_via_pandas(df, parquet_dir, csv_dir, output_subdir)
+        return {"parquet_dir": parquet_dir, "csv_dir": csv_dir}
 
-    # Convert array columns to pipe-delimited strings for CSV compatibility
-    csv_df = df
-    for field in df.schema.fields:
-        if field.dataType.typeName() == "array":
-            csv_df = csv_df.withColumn(field.name, F.concat_ws("|", F.col(field.name)))
+    try:
+        df.write.mode("overwrite").parquet(str(parquet_dir))
 
-    csv_df.coalesce(1).write.mode("overwrite").option("header", "true").csv(str(csv_dir))
+        # Convert array columns to pipe-delimited strings for CSV compatibility
+        csv_df = df
+        for field in df.schema.fields:
+            if field.dataType.typeName() == "array":
+                csv_df = csv_df.withColumn(field.name, F.concat_ws("|", F.col(field.name)))
+
+        csv_df.coalesce(1).write.mode("overwrite").option("header", "true").csv(str(csv_dir))
+    except Exception as exc:
+        if os.name == "nt" and any(
+            marker in str(exc) for marker in ("checkHadoopHome", "winutils", "NativeIO", "HADOOP_HOME")
+        ):
+            _export_via_pandas(df, parquet_dir, csv_dir, output_subdir)
+        else:
+            raise
     return {"parquet_dir": parquet_dir, "csv_dir": csv_dir}
+
+
+def count_parquet_rows(spark, parquet_dir: Path) -> int:
+    """Verify exported Parquet row count via Spark or pandas/pyarrow fallback on Windows."""
+    if _has_windows_hadoop_winutils():
+        return int(spark.read.parquet(str(parquet_dir)).count())
+    import pandas as pd
+
+    return int(len(pd.read_parquet(parquet_dir)))
 
 
 def run_pyspark_etl(spark, data_root: Path) -> list[dict[str, Any]]:
