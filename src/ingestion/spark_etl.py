@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import os
+import shutil
 from pathlib import Path
 from typing import Any
 
@@ -16,8 +18,57 @@ from src.ingestion.schemas import (
 from src.preprocessing.cleaning import clean_mental_health_df, clean_sleep_health_df, to_snake_case
 
 
+def _prepend_bin_to_path(java_home: Path) -> None:
+    bin_dir = str(java_home / "bin")
+    current_path = os.environ.get("PATH", "")
+    parts = [p for p in current_path.split(os.pathsep) if p]
+    if bin_dir.lower() not in {p.lower() for p in parts}:
+        os.environ["PATH"] = f"{bin_dir}{os.pathsep}{current_path}" if current_path else bin_dir
+
+
+def ensure_java_home() -> str | None:
+    """Resolve JAVA_HOME (including Windows Registry fallback when IDE env is stale)."""
+    java_exe = "java.exe" if os.name == "nt" else "java"
+    env_home = os.environ.get("JAVA_HOME", "").strip()
+    if env_home:
+        candidate = Path(env_home)
+        if (candidate / "bin" / java_exe).exists():
+            _prepend_bin_to_path(candidate)
+            return str(candidate)
+
+    which_java = shutil.which("java")
+    if which_java:
+        resolved = Path(which_java).resolve()
+        if resolved.parent.name.lower() == "bin":
+            os.environ.setdefault("JAVA_HOME", str(resolved.parent.parent))
+        return os.environ.get("JAVA_HOME") or str(resolved.parent.parent)
+
+    if os.name == "nt":
+        import winreg
+
+        reg_locations = (
+            (winreg.HKEY_CURRENT_USER, r"Environment"),
+            (winreg.HKEY_LOCAL_MACHINE, r"SYSTEM\CurrentControlSet\Control\Session Manager\Environment"),
+        )
+        for root, subkey in reg_locations:
+            try:
+                with winreg.OpenKey(root, subkey) as key:
+                    val, _ = winreg.QueryValueEx(key, "JAVA_HOME")
+            except OSError:
+                continue
+            expanded = os.path.expandvars(str(val).strip().strip('"'))
+            if expanded:
+                candidate = Path(expanded)
+                if (candidate / "bin" / "java.exe").exists():
+                    os.environ["JAVA_HOME"] = str(candidate)
+                    _prepend_bin_to_path(candidate)
+                    return str(candidate)
+    return None
+
+
 def create_spark_session(app_name: str = "NeuroLens-PySpark-ETL", master: str = "local[*]"):
     """Initialize and return a configured SparkSession."""
+    ensure_java_home()
     from pyspark.sql import SparkSession
 
     spark = (
