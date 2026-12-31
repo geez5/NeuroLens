@@ -26,7 +26,7 @@
 - **Empirical sleep–mood–anxiety bridges:** In a network analysis of 7,113 nurses, Chen et al. (2025) found that *insomnia* and *sleep disturbance* served as the primary bridge symptoms linking poor sleep quality, anxiety, and depression ([PMID: 40499830](https://pubmed.ncbi.nlm.nih.gov/40499830/)).
 
 ### Implications for NeuroLens
-- `sql/comorbidity.sql` and `notebooks/04_exploratory_analysis.ipynb` should quantify symptom co-occurrence matrices across `Feeling_Sad_Down`, `Anxious_Nervous`, `Sleep_Trouble`, `Fatigue`, `Concentration_Difficulty`, and `Sleep Disorder`, highlighting sleep disturbance and fatigue as bridge candidates.
+- `sql/comorbidity.sql`, `notebooks/04_sql_analysis.ipynb`, and `notebooks/05_statistical_testing.ipynb` should quantify symptom co-occurrence matrices across `Feeling_Sad_Down`, `Anxious_Nervous`, `Sleep_Trouble`, `Fatigue`, `Concentration_Difficulty`, and `Sleep Disorder`, highlighting sleep disturbance and fatigue as bridge candidates.
 
 ---
 
