@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "NeuroLens"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e7ab34cb-a7ab-4935-841d-31e6a706a8fb"
+  }
+}

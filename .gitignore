@@ -36,3 +36,7 @@ outputs/charts/*
 Thumbs.db
 .vscode/
 .idea/
+
+# Power BI Desktop local cache & settings
+**/.pbi/
+
